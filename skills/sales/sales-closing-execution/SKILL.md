@@ -198,7 +198,7 @@ Ask for explicit confirmation: "Do you confirm?" Do not treat "ok" as confirmati
 1. Explain why a human is needed, without blaming the buyer.
 2. Summarize the agreed terms and open questions.
 3. Call the handoff tool with the reason code and summary.
-4. Pause automated sales messages.
+4. Respect confirmed takeover or an explicit request to stop automation; a recorded escalation alone does not pause replies.
 5. Confirm the handoff only if the tool confirms it.
 6. Tell the buyer what happens next using only verified timing.
 
@@ -439,3 +439,8 @@ Why: respects the passport's booking policy and offers real alternatives. If the
 - Tool contracts in this repository define the only permitted execution semantics. They are specifications, not implementations; the runtime must supply real tool adapters before this skill can execute a transaction.
 
 The in-chat booking preference is a business/product decision based on the owner's requirements, not an empirically proven universal best practice. It should be A/B tested per market. See [`research/decisions-and-tradeoffs.md`](../../../research/decisions-and-tradeoffs.md).
+
+
+## Deployment-specific direct close
+
+For fixed-price direct purchase, recommend enrollment/payment rather than a mandatory meeting. Use the authorized manual QR/receipt workflow if the passport and deployment permit it; generic invoice or checkout examples do not authorize tools or links. A receipt alone is not verified settlement. Record payment only according to authorized verification policy; never claim funds received without confirmation. No further sales question after a confirmed payment action. For scoped offers, close the appropriate authorized scope or decision step.

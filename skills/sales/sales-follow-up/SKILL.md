@@ -148,8 +148,8 @@ Follow `sales-language-adaptation`:
 Scheduling lifecycle:
 
 1. Decide eligibility (Step 1) and the exact time (Step 2).
-2. Call the messaging adapter's `schedule_text` or `schedule_template` with the consent record, reason code, timezone, and `send_at`.
-3. A `created` response with a `scheduled_message_id` means the message is **queued, not sent**. Record it in `state.follow_up` (`status: scheduled`, `scheduled_message_id`, `next_due_at`).
+2. Use the deployment's authorized scheduler (generic messaging adapter or profile CRM scheduler), with the eligible basis, reason, timezone and due time. Follow its actual tool contract.
+3. Confirm scheduling only from the actual tool result. A queued CRM activity or scheduled message is not sent. Record the returned reference in the authorized state store.
 4. The adapter re-checks consent and opt-out at dispatch. If the buyer opted out or replied, the scheduled message must be cancelled; mark `close_reason`.
 5. The message is `sent` only when the adapter returns `sent`.
 6. When the buyer replies, mark `follow_up.status: replied` and cancel any pending schedule.
@@ -194,7 +194,7 @@ Record in `state.follow_up` and the CRM:
 - opt-out status and any `close_reason`;
 - whether the thread is now owned by a human.
 
-When the cadence ends without a response, send at most one clean close-out if the passport allows it. Then stop. Do not restart the sequence under a new reason code to evade the limit.
+When the cadence ends without a response, any close-out counts within the total allowed follow-up limit; do not send an extra message beyond it. Then stop. Do not restart the sequence under a new reason code to evade the limit.
 
 ## Branches
 
@@ -381,3 +381,8 @@ Why: factual, no blame, offers a real path, accepts a no.
 - Agent Skills specification for progressive disclosure: <https://agentskills.io/specification>.
 
 Cadence values are deliberately absent. The business must define them in the passport and test them in its own market.
+
+
+## Deployment boundary
+
+The passport remains the source of follow-up permission and limits. An available CRM scheduler does not authorize outreach when the passport disables it. For Daniyar, use the profile CRM follow-up card protocol instead of a parallel messaging schedule; do not claim delivery until confirmed. A customer reply invalidates a stale pending follow-up; recheck before dispatch.

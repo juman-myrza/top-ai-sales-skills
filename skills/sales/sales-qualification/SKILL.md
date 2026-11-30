@@ -301,3 +301,8 @@ Qualification logic here is a conservative synthesis of:
 - Jim Camp, _Start with No_ (2002), for permission to say no and decision clarity.
 
 These frameworks are practitioner tools, not peer-reviewed laws. The repository uses them as structured questioning aids, not as evidence that a particular script causes a sale. See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md).
+
+
+## Minimum viable qualification
+
+Required information is required only before the decision or action it actually gates, not before answering or recommending. Fixed-price B2C: goal and material eligibility constraints; no mandatory budget, authority or business metrics interview. Scoped B2B: process, scope drivers and decision authority as relevant. If the buyer already stated intent, do not ask it again. Do not disqualify solely for an unknown minor fact.

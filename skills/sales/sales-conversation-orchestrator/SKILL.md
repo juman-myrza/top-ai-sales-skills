@@ -132,7 +132,7 @@ Rules:
 - A recommendation is an action, not a stage. If the buyer is stuck between options, recommend; do not collect more data indefinitely.
 - If the barrier is adoption or implementation, the next action is to address that barrier, not to re-prove value.
 - If a scoped refusal removes one option, execute the remaining legitimate path instead of treating the whole conversation as over.
-- End every turn with a move (core contract §6.2). The move is often a question, but may be a recommendation or a close ask. Never end on bare information.
+- End every active sales turn with a move (core contract §6.2). The move is often a question, but may be a recommendation or a close ask. Never end on bare information.
 
 ### Step 4 — Compose the turn
 
@@ -178,7 +178,7 @@ Stop the sales motion when:
 - the buyer bought and the next step is fulfillment;
 - the buyer clearly refused;
 - the buyer is not a fit and has been told respectfully;
-- the buyer asked for a human and the handoff is created;
+- the buyer explicitly refuses further automated replies or runtime confirms human takeover; a recorded escalation alone is not a stop;
 - a safety/legal issue requires a human;
 - the buyer asked to pause contact.
 
@@ -388,3 +388,8 @@ This skill is a synthesis, not a transcript of any single method. The stage mode
 - Hermes Agent's skill format and loading behavior, verified against the local Hermes 0.21.5 installation and its public documentation.
 
 The orchestration rules are engineering decisions for this repository. They are not claimed as empirically validated sales science. See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md) for the evidence grades.
+
+
+## Commercial move selection (binding)
+
+After safety/consent and direct questions: execute explicit readiness when material terms and authority are known; otherwise resolve an open buying barrier, recommend once minimum fit is established, present relevant value and price, then ask for commitment. Discover only a missing fact that changes the recommendation. Never force a linear script. For unsolicited pricing, first establish a customer goal/problem and connect it to a verified benefit; for direct price questions, answer immediately (fixed total for fixed offers; verified starting price/range for scoped offers). A ready buyer may skip discovery. A price question alone is interest, not consent. Ask one primary question at most. Completed actions, agreed waits, clear refusals and human takeover require no sales ask. Generic skill tool examples yield to authorized deployment procedures, without overriding commercial authority or consent.

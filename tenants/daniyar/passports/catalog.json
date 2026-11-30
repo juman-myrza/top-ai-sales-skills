@@ -7,12 +7,12 @@
       "sha256": "421c5c0a49853a616e3511e770634d0cfbad65eedc425b7cec5fd6c429aea828"
     },
     "ai-agent-training": {
-      "current_version": "3.0.1",
-      "file": "offers/ai-agent-training/3.0.1.json",
+      "current_version": "3.1.0",
+      "file": "offers/ai-agent-training/3.1.0.json",
       "passport_id": "ai-agent-training",
-      "sha256": "ef104a3676a29cf30cf7e7cf84853725049fbe7c2524865bad3864cc0fc33302"
+      "sha256": "3a9772af9bad6f6068a73a7c7142e1e75a6ecca130e90de89500853a04b55cdb"
     }
   },
   "tenant_id": "daniyar",
-  "updated_at": "2026-11-19T10:15:00+06:00"
+  "updated_at": "2026-11-30T23:04:00+06:00"
 }

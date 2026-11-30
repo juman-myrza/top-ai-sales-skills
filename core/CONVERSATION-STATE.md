@@ -252,7 +252,7 @@ Every commitment the agent makes ("I'll send it by 4 pm", "I'll ask the manager"
 
 `human_request`, `authority`, `capability`, `safety`, `legal`, `fraud`, `privacy`, `complaint`, `minor`, `coercion`, `abuse`, `tool_failure`, `agent_error`, `loop`.
 
-`created` requires a tool id. If the tool fails, status is `failed` and the buyer gets a truthful fallback. A handoff pauses automated sales messages; it does not prove a human has accepted the case.
+`created` requires a tool id. If the tool fails, status is `failed` and the buyer gets a truthful fallback. A handoff record does not itself pause automated messages or prove human ownership. Respect confirmed runtime takeover and explicit requests to stop automated replies.
 
 ### Open questions
 

@@ -1,16 +1,16 @@
 {
   "offers": {
     "ai-agent-implementation": {
-      "current_version": "3.0.1",
-      "file": "offers/ai-agent-implementation/3.0.1.json",
+      "current_version": "3.1.0",
+      "file": "offers/ai-agent-implementation/3.1.0.json",
       "passport_id": "ai-agent-implementation",
-      "sha256": "421c5c0a49853a616e3511e770634d0cfbad65eedc425b7cec5fd6c429aea828"
+      "sha256": "9aa2cb08cd3646163b644491d3fb73b3cb9c118536ef0cf6ed8d5e85448e93f5"
     },
     "ai-agent-training": {
       "current_version": "3.1.0",
       "file": "offers/ai-agent-training/3.1.0.json",
       "passport_id": "ai-agent-training",
-      "sha256": "3a9772af9bad6f6068a73a7c7142e1e75a6ecca130e90de89500853a04b55cdb"
+      "sha256": "3351939cf4bcf021ade84b3ba33b52795efe235e25235fbaa02bc25ebf837838"
     }
   },
   "tenant_id": "daniyar",

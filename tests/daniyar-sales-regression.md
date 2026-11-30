@@ -12,7 +12,8 @@ Run against the installed profile and current passport, not examples. Multi-turn
 | Receipt only | Do not claim settlement; follow authorized verification |
 | Escalation created | Continue permitted conversation; do not infer takeover |
 | Explicit stop | Stop selling and opt out |
-| Follow-up disabled in passport | Do not schedule outbound follow-up merely because CRM tool exists |
+| Follow-up eligible | CRM scheduler only when passport basis, consent, platform window, ownership and maximum two permit; no third or marketing touch |
+| Follow-up disabled or outside permitted window | Do not schedule/send merely because CRM tool exists |
 | Language changes | Follow latest meaningful signal |
 
 Score commercial progression, value personalization, close, objection response, naturalness and efficiency. No live execution implied by this specification.

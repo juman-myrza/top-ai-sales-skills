@@ -263,3 +263,8 @@ Before choosing a side, ask:
 - [ ] Can I explain the choice in one honest sentence?
 
 If two options survive all six, choose the one that better serves the buyer's informed decision — not the one that is easier to close.
+
+
+## Profile execution and ownership
+
+Generic adapter examples are not a second execution procedure. Use an authorized profile's equivalent operational contract if available. A confirmed escalation or queued handoff is not human ownership; stop automated replies on explicit buyer refusal or confirmed runtime takeover, and stop only the affected issue when approval is pending. For fixed-price offers, a direct price answer is the full verified total, not an artificial starting price. For unsolicited offers, establish relevant value first unless the buyer is already ready to purchase.

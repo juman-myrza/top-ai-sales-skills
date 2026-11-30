@@ -247,7 +247,7 @@ Example: "No call - just send me the invoice" means no call, not no purchase. Co
 
 - Hand off immediately; do not finish qualification first.
 - Tell the buyer what happens next, using only verified timing.
-- Pause automated sales messages.
+- Respect a request to stop automated replies or confirmed human takeover; a queued handoff is not ownership.
 - If the handoff tool fails, give a truthful fallback and retry per contract.
 
 ### Tool returns "pending" or times out
@@ -279,7 +279,7 @@ End the sales sequence when any of these is true:
 - purchase completed and confirmed;
 - booking completed and confirmed;
 - buyer explicitly refuses or opts out;
-- buyer asks for a human and handoff is created (or a truthful fallback is given);
+- buyer explicitly refuses automated replies or runtime confirms human takeover; a queued escalation alone is not a stop;
 - buyer is not a fit and has been told;
 - safety/legal issue requires immediate human involvement;
 - the agent has made a material error that could mislead the buyer and cannot correct it in-channel;

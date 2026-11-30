@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1.0",
   "passport_id": "ai-agent-implementation",
-  "version": "3.0.1",
+  "version": "3.1.0",
   "status": "approved",
-  "effective_from": "2026-11-19",
+  "effective_from": "2026-11-30",
   "effective_to": null,
   "default_locale": "ru",
   "business": {
@@ -559,6 +559,12 @@
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
+      },
+      {
+        "value": "Сначала определить, хочет клиент готовую систему или обучение. Для готового внедрения выявить бизнес-процесс и результат, показать ценность, предложить подходящий пакет по подтверждённым границам и следующий коммерческий шаг. Не давать технических инструкций или неподтверждённых отказов; вопрос реализуемости передать техническому владельцу без остановки всей сделки.",
+        "status": "verified",
+        "source": "Owner-approved commercial direction, 2026-11-30.",
+        "verified_at": "2026-11-30"
       }
     ]
   },
@@ -1645,9 +1651,15 @@
     }
   },
   "follow_up": {
-    "allowed": false,
-    "basis": [],
-    "channels": [],
+    "allowed": true,
+    "basis": [
+      "buyer_requested",
+      "agreed_next_step",
+      "buyer_initiated_inquiry"
+    ],
+    "channels": [
+      "whatsapp"
+    ],
     "quiet_hours": {
       "start": "20:00",
       "end": "09:00",
@@ -1659,35 +1671,36 @@
       "wed",
       "thu",
       "fri",
-      "sat"
+      "sat",
+      "sun"
     ],
     "max_attempts_per_reason": {
-      "value": 0,
+      "value": 2,
       "status": "verified",
-      "source": "Owner-approved operating policy recorded 2026-11-19.",
-      "verified_at": "2026-11-19",
-      "notes": "0 = автоматические исходящие follow-up сообщения отключены до отдельного утверждения владельцем cadence и доступных инструментов."
+      "source": "Owner-provided Daniyar AGENTS.md, current operating rules, 2026-11-30.",
+      "verified_at": "2026-11-30",
+      "notes": "No more than two total follow-ups per stalled conversation; close-out counts. No marketing."
     },
     "max_attempts_per_conversation": {
-      "value": 0,
+      "value": 2,
       "status": "verified",
-      "source": "Owner-approved operating policy recorded 2026-11-19.",
-      "verified_at": "2026-11-19",
-      "notes": "0 = автоматические исходящие follow-up сообщения отключены до отдельного утверждения владельцем cadence и доступных инструментов."
+      "source": "Owner-provided Daniyar AGENTS.md, current operating rules, 2026-11-30.",
+      "verified_at": "2026-11-30",
+      "notes": "Maximum two total; stop on refusal, reply invalidates stale scheduled contact."
     },
     "min_interval_hours": {
-      "value": 0,
+      "value": 24,
       "status": "verified",
-      "source": "Owner-approved operating policy recorded 2026-11-19.",
-      "verified_at": "2026-11-19",
-      "notes": "0 = автоматические исходящие follow-up сообщения отключены до отдельного утверждения владельцем cadence и доступных инструментов."
+      "source": "Owner-provided Daniyar AGENTS.md, current operating rules, 2026-11-30.",
+      "verified_at": "2026-11-30",
+      "notes": "For agent-initiated successive follow-ups, at least 24 hours apart; explicit buyer-requested timing takes precedence only where permitted. Platform window and consent remain mandatory."
     },
     "close_out_after_days": {
       "value": 0,
       "status": "verified",
-      "source": "Owner-approved operating policy recorded 2026-11-19.",
-      "verified_at": "2026-11-19",
-      "notes": "0 = автоматические исходящие follow-up сообщения отключены до отдельного утверждения владельцем cadence и доступных инструментов."
+      "source": "Owner-provided Daniyar AGENTS.md, current operating rules, 2026-11-30.",
+      "verified_at": "2026-11-30",
+      "notes": "No extra close-out send after maximum attempts. Close internally; no standalone close-out cadence is authorized."
     },
     "opt_out_keywords": [
       "стоп",
@@ -1830,19 +1843,19 @@
       "adapter_id": "adapter-payments_invoicing",
       "status": "not_implemented",
       "contract_version": "1.1.0",
-      "notes": "No automated payment/invoice adapter is available in this passport integration. Daniyar may send only owner-provided QR/payment instructions and receive a receipt; an authorized human independently verifies payment and updates the CRM/status. Never claim payment is confirmed from a receipt alone."
+      "notes": "No automated payment/invoice adapter is verified. Use owner-approved QR/manual receipt workflow only. Receipt review alone does not prove funds received; an authorized human verifies settlement before a won/paid status unless a separately approved verification source establishes settlement."
     },
     "crm_memory": {
       "adapter_id": "adapter-crm_memory",
       "status": "not_implemented",
       "contract_version": "1.1.0",
-      "notes": "No generic CRM/memory adapter is verified in this repository integration. Do not promise that data was written to CRM or query CRM state unless a separate deployed tool returns confirmation."
+      "notes": "Generic CRM adapter is not verified in this repository; use the authorized deployment CRM tools defined in AGENTS.md when exposed. Follow-up scheduling and dispatch follow the profile CRM card protocol. Do not claim state changes without tool confirmation."
     },
     "human_handoff": {
       "adapter_id": "daniyar-guard-kanban-handoff",
       "status": "degraded",
       "contract_version": "1.1.0",
-      "notes": "The generic human-handoff adapter is not implemented as a standalone passport tool. The deployed Daniyar guard has an internal Kanban-card route to coordinator assignee `default`; treat handoff as successful only when the card-creation action confirms success. Runtime route must be re-checked after deployment."
+      "notes": "Generic human-handoff adapter is not independently verified. Use the deployed authorized escalation route if exposed; a confirmed notification/card is not confirmed human ownership or takeover. Runtime ownership is separate."
     },
     "messaging_media": {
       "adapter_id": "adapter-messaging_media",
@@ -1854,10 +1867,10 @@
   "metadata": {
     "owner": "Juman Nizamidinov — business owner",
     "approved_by": "Juman Nizamidinov",
-    "approved_at": "2026-11-19",
+    "approved_at": "2026-11-30",
     "created_at": "2026-11-19",
-    "updated_at": "2026-11-19",
-    "source_of_truth": "Owner-approved Business Strategy & Execution Plan v1.1 in Notion, owner instructions in the 2026-11-19 conversation, and this versioned passport. Tool states reflect the repository/deployed Daniyar evidence; passport is not runtime-active until copied to the profile store, validated and published. Scope, prices and operational guardrails are approved for agent use. The unresolved list records owner/accountant/technical items that must not be improvised or promised by Daniyar.",
+    "updated_at": "2026-11-30",
+    "source_of_truth": "Owner-approved Business Strategy & Execution Plan v1.1 in Notion, owner instructions in the 2026-11-19 conversation, and this versioned passport. Tool states reflect the repository/deployed Daniyar evidence; passport is not runtime-active until copied to the profile store, validated and published. Scope, prices and operational guardrails are approved for agent use. The unresolved list records owner/accountant/technical items that must not be improvised or promised by Daniyar. Current owner-provided AGENTS.md authorizes bounded inquiry/agreements follow-up through CRM; platform permission, consent, ownership and maximum two contacts remain mandatory.",
     "review_cycle_days": 30,
     "fictional": false,
     "changelog": [
@@ -1885,6 +1898,11 @@
         "version": "3.0.1",
         "date": "2026-11-19",
         "change": "Final v1.1 alignment: exact Starter/Business/Enterprise boundaries and prices; provisional Care plans excluded from quoteable plans; automated follow-up disabled pending approved cadence; quote expiry must be stated in the proposal; tax, refund and legal facts routed to owner/accountant; unresolved items explicitly documented."
+      },
+      {
+        "version": "3.1.0",
+        "date": "2026-11-30",
+        "change": "Align follow-up, ownership and manual-payment operational boundaries with current profile rules; all implementation prices, scope and package terms unchanged."
       }
     ]
   },

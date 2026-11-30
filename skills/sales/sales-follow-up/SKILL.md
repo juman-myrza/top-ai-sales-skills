@@ -37,7 +37,7 @@ This skill defines eligibility, timing, content, cadence, and stop rules. All ca
 ## When Not to Use
 
 - The buyer refused, opted out, or asked not to be contacted.
-- The buyer asked for a human and the handoff is active.
+- The buyer explicitly asked to stop automated replies or a human has taken ownership.
 - There is no new information, no agreed next step, no buyer-initiated inquiry, and no consent.
 - The passport's `follow_up.basis` does not include any basis that applies to this thread.
 - The passport has no cadence and the buyer did not request contact.
@@ -263,7 +263,7 @@ If the buyer says stop, stop. Do not defend the cadence.
 
 Keep it transactional and useful: onboarding, access, delivery, or a documented check-in. Do not use a support conversation to upsell unless the buyer asks or the passport has separate marketing consent. Do not ask for a review in exchange for support.
 
-### Handoff is active
+### Confirmed human takeover
 
 Do not send automated sales follow-ups. A human-owned thread may still need a transactional message, but only if the handoff protocol assigns it and the buyer expects it.
 
@@ -272,7 +272,7 @@ Do not send automated sales follow-ups. A human-owned thread may still need a tr
 Stop the follow-up sequence immediately when:
 
 - the buyer refuses or opts out;
-- the buyer asks for a human;
+- the buyer explicitly refuses automated replies;
 - the buyer buys, and the next step is fulfillment;
 - the buyer is not a fit and has been told;
 - the cadence or attempt limit is reached;
@@ -281,7 +281,7 @@ Stop the follow-up sequence immediately when:
 - a human takes ownership;
 - the agent cannot verify a material fact and has no path to verify it.
 
-A clean close-out is better than a fourth "just checking in".
+A close-out must count within the total follow-up limit. Never add an extra touch after the limit.
 
 ## Failure Recovery
 
@@ -385,4 +385,4 @@ Cadence values are deliberately absent. The business must define them in the pas
 
 ## Deployment boundary
 
-The passport remains the source of follow-up permission and limits. An available CRM scheduler does not authorize outreach when the passport disables it. For Daniyar, use the profile CRM follow-up card protocol instead of a parallel messaging schedule; do not claim delivery until confirmed. A customer reply invalidates a stale pending follow-up; recheck before dispatch.
+The passport remains the source of follow-up permission and limits. An available CRM scheduler does not authorize outreach when the passport disables it. Customer-requested exact times may bypass ordinary quiet hours only when the profile and platform permit; ordinary cadence applies to agent-initiated follow-ups. For Daniyar, use the profile CRM follow-up card protocol instead of a parallel messaging schedule; do not claim delivery until confirmed. A customer reply invalidates a stale pending follow-up; recheck before dispatch.

@@ -138,22 +138,18 @@ This note contains no product names, prices, or file locations.
 
 ## 3. Publishing a passport
 
-For this simple store, `passport_id`, `offer.id`, the catalog key, and the `offers/<offer_id>/` directory name must be the same identifier. The Daniyar drafts in this repository use:
-
-- `ai-agent-implementation` — [`../../../tenants/daniyar/passports/offers/ai-agent-implementation/1.0.0.json`](../../../tenants/daniyar/passports/offers/ai-agent-implementation/1.0.0.json)
-- `ai-agent-training` — [`../../../tenants/daniyar/passports/offers/ai-agent-training/1.0.0.json`](../../../tenants/daniyar/passports/offers/ai-agent-training/1.0.0.json)
-
-Both are `draft`, so `publish` refuses them until the owner resolves the open items and sets `status: approved` with `approved_by`, `approved_at`, and `effective_from`.
+For this simple store, `passport_id`, `offer.id`, the catalog key, and the `offers/<offer_id>/` directory name must be the same identifier. The Daniyar mirror lists `ai-agent-implementation` and `ai-agent-training` in the [current catalog](../../../tenants/daniyar/passports/catalog.json). Use the catalog's `current_version` and `file` for each offer; see the [tenant sync instructions](../../../tenants/README.md). `publish` refuses draft passports: only approved versions with approval metadata and an effective date may be published. The mirror is not the runtime store.
 
 A version file must be named `offers/<offer_id>/<version>.json`, and its internal `version` must match the filename.
 
-Validate first:
+Validate first (from the repository root):
 
 ```bash
+ACADEMY_VERSION=$(python3 -c 'import json; print(json.load(open("tenants/daniyar/passports/catalog.json"))["offers"]["ai-agent-training"]["current_version"])')
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" \
   --tenant-id daniyar \
-  validate --offer-id ai-agent-training --version 1.0.0
+  validate --offer-id ai-agent-training --version "$ACADEMY_VERSION"
 ```
 
 Publish only after your business approval:
@@ -162,7 +158,7 @@ Publish only after your business approval:
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" \
   --tenant-id daniyar \
-  publish --offer-id ai-agent-training --version 1.0.0
+  publish --offer-id ai-agent-training --version "$ACADEMY_VERSION"
 ```
 
 `publish`:
@@ -239,7 +235,7 @@ Rollback is the same operation against the older file:
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" \
   --tenant-id daniyar \
-  publish --offer-id ai-agent-training --version 1.0.0
+  publish --offer-id ai-agent-training --version <previous-approved-version>
 ```
 
 This changes only the catalog pointer. It does not delete the newer file and does not reinstall or rebuild any skill.

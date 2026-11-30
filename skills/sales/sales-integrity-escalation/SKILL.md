@@ -365,9 +365,9 @@ Why: immediate correction, no defensiveness, escalation if the error affected a 
 - Robert Cialdini, _Influence_ (1984; expanded editions), for the mechanics of persuasion and the ethical boundary between influence and manipulation. Cialdini's principles are descriptive tendencies, not a license to fabricate scarcity or social proof.
 - Jordan Belfort's _Way of the Wolf_ (2017) is not an integrity source. His fraud conviction and restitution order are public record. This repository takes from top closers their energy, certainty, tonality, control of the conversation and objection looping (see `sales-objection-negotiation` Step 3a). It excludes deception, fake scarcity, manufactured urgency and pressure after a refusal. See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md).
 
-Escalation rules are operational policy, not legal advice. The business must have its own lawyer and safety lead review the final thresholds.
+Operational policy, not legal advice; review thresholds locally.
 
 
 ## Ownership distinction
 
-Separate escalation notification, handoff creation and confirmed human takeover. Only the runtime or explicit buyer stop determines reply ownership; never claim human acceptance from a queued card. Pause only a blocked issue unless safety, refusal or confirmed ownership requires wider stopping.
+Escalation/card creation is not takeover. Respect explicit stop and runtime ownership; pause only the affected issue unless safety requires more.

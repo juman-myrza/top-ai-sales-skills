@@ -379,7 +379,7 @@ Why: the orchestrator chooses the move from history and diagnosis, not from the 
 
 ## Sources
 
-This skill is a synthesis, not a transcript of any single method. The stage model, "answer first", optional-question rule, and verification gates are original design choices informed by:
+Design sources:
 
 - Neil Rackham, _SPIN Selling_ (1988), and Huthwaite International's description of SPIN's investigation and commitment stages: <https://www.huthwaiteinternational.com/spin-methodology>.
 - Chris Voss, _Never Split the Difference_ (2016), for tactical empathy and calibrated questions, used here without the manipulative framing sometimes attached to them.
@@ -387,9 +387,9 @@ This skill is a synthesis, not a transcript of any single method. The stage mode
 - The Agent Skills specification's progressive-disclosure model: <https://agentskills.io/specification>.
 - Hermes Agent's skill format and loading behavior, verified against the local Hermes 0.21.5 installation and its public documentation.
 
-The orchestration rules are engineering decisions for this repository. They are not claimed as empirically validated sales science. See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md) for the evidence grades.
+Engineering rules, not validated sales science. See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md) for the evidence grades.
 
 
 ## Commercial move selection (binding)
 
-After safety/consent and direct questions: execute explicit readiness when material terms and authority are known; otherwise resolve an open buying barrier, recommend once minimum fit is established, present relevant value and price, then ask for commitment. Discover only a missing fact that changes the recommendation. Never force a linear script. For unsolicited pricing, first establish a customer goal/problem and connect it to a verified benefit; for direct price questions, answer immediately (fixed total for fixed offers; verified starting price/range for scoped offers). A ready buyer may skip discovery. A price question alone is interest, not consent. Ask one primary question at most. Completed actions, agreed waits, clear refusals and human takeover require no sales ask. Generic skill tool examples yield to authorized deployment procedures, without overriding commercial authority or consent.
+After safety and direct answers: execute readiness; resolve barriers; recommend with relevant value then price and commitment; otherwise discover only decision-changing facts. Direct price: full fixed total or verified scoped range. Unsolicited price: after value, unless ready. Interest is not consent. Follow authorized profile execution.

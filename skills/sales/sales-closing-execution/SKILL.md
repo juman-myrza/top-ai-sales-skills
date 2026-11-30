@@ -438,9 +438,9 @@ Why: respects the passport's booking policy and offers real alternatives. If the
 - Agent Skills specification, for the skill's structure and progressive disclosure: <https://agentskills.io/specification>.
 - Tool contracts in this repository define the only permitted execution semantics. They are specifications, not implementations; the runtime must supply real tool adapters before this skill can execute a transaction.
 
-The in-chat booking preference is a business/product decision based on the owner's requirements, not an empirically proven universal best practice. It should be A/B tested per market. See [`research/decisions-and-tradeoffs.md`](../../../research/decisions-and-tradeoffs.md).
+In-chat booking preference is owner policy, not universal evidence. See [`research/decisions-and-tradeoffs.md`](../../../research/decisions-and-tradeoffs.md).
 
 
 ## Deployment-specific direct close
 
-For fixed-price direct purchase, recommend enrollment/payment rather than a mandatory meeting. Use the authorized manual QR/receipt workflow if the passport and deployment permit it; generic invoice or checkout examples do not authorize tools or links. A receipt alone is not verified settlement. Record payment only according to authorized verification policy; never claim funds received without confirmation. No further sales question after a confirmed payment action. For scoped offers, close the appropriate authorized scope or decision step.
+Fixed-price buyers close via enrollment/payment, not a mandatory meeting. Use authorized QR/receipt or other profile tools; examples grant no authority. Receipt review is not settlement verification. Confirm only verified payment; no sales ask after payment. Scoped offers close the authorized scope or next decision.

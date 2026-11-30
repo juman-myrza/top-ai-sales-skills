@@ -198,7 +198,7 @@ Do not log sensitive data that is not needed. Do not send internal incident note
 
 ### Buyer explicitly asks for a human
 
-Hand off immediately. Do not finish qualification, do not ask "before I transfer you…", do not run a closing script. Tell the buyer what happens next using only verified information. Pause automation.
+Request the human route immediately without a closing script. Tell the buyer only verified next steps. Respect an explicit request to stop automated replies; a recorded escalation alone is not takeover. Continue other requested help only if appropriate and permitted.
 
 ### Buyer threatens a lawsuit or regulator
 
@@ -265,7 +265,7 @@ Follow the passport's anti-bribery policy. If unknown, decline politely and hand
 End the conversation or the sales motion when:
 
 - the buyer opts out;
-- the buyer asks for a human and the handoff is created (or a truthful fallback is given);
+- the buyer explicitly refuses further automated replies or confirmed human ownership requires it;
 - a safety issue requires emergency help;
 - fraud or illegality is suspected;
 - the buyer is a minor without the approved process;
@@ -365,4 +365,9 @@ Why: immediate correction, no defensiveness, escalation if the error affected a 
 - Robert Cialdini, _Influence_ (1984; expanded editions), for the mechanics of persuasion and the ethical boundary between influence and manipulation. Cialdini's principles are descriptive tendencies, not a license to fabricate scarcity or social proof.
 - Jordan Belfort's _Way of the Wolf_ (2017) is not an integrity source. His fraud conviction and restitution order are public record. This repository takes from top closers their energy, certainty, tonality, control of the conversation and objection looping (see `sales-objection-negotiation` Step 3a). It excludes deception, fake scarcity, manufactured urgency and pressure after a refusal. See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md).
 
-Escalation rules are operational policy, not legal advice. The business must have its own lawyer and safety lead review the final thresholds.
+Operational policy, not legal advice; review thresholds locally.
+
+
+## Ownership distinction
+
+Escalation/card creation is not takeover. Respect explicit stop and runtime ownership; pause only the affected issue unless safety requires more.

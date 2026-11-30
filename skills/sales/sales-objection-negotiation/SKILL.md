@@ -182,7 +182,7 @@ A clean no preserves the relationship and the business's pricing integrity.
 3. If budget: ask what range is available; check passport options.
 4. If comparison: ask what they are comparing; compare verified scope.
 5. Never respond with "What's your budget?" as the first move; it feels like a trap.
-6. After clarifying and answering, ask: "If the price works out, are you ready to start?" If yes, move to closing. If no, the objection is not price; find the real one.
+6. After clarifying and answering, ask: "If the price works out, are you ready to start?" If yes, move to closing. If no, price may still be a real constraint or one of several barriers; ask only if clarification would change the next step.
 
 ### "I need to think about it"
 
@@ -370,3 +370,8 @@ Why: one acknowledgment, no rebuttal, clean exit.
 - Gartner's B2B buying research, for multi-stakeholder consensus and unhealthy conflict: <https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process>.
 
 These are practitioner frameworks and negotiation research, not proof that a specific script will close a specific deal. See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md).
+
+
+## Resolve and reclose
+
+Acknowledge, clarify when needed, respond with new verified value or authorized terms, and ask for the next commitment. Do not repeat the same pitch. At most two substantive attempts on an unresolved objection; relabeling it does not reset the count. If no progress after two attempts, offer an eligible follow-up or close politely. Genuine inability to pay is not a challenge to overcome through pressure.

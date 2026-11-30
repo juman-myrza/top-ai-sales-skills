@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1.0",
-  "passport_id": "ai-agent-implementation",
-  "version": "3.0.1",
+  "passport_id": "ai-agent-training",
+  "version": "3.1.0",
   "status": "approved",
-  "effective_from": "2026-11-19",
+  "effective_from": "2026-11-30",
   "effective_to": null,
   "default_locale": "ru",
   "business": {
@@ -59,39 +59,45 @@
     ]
   },
   "offer": {
-    "id": "ai-agent-implementation",
-    "name": "AI Agent Implementation & Business Automation",
-    "type": "service",
+    "id": "ai-agent-training",
+    "name": "AI Academy — Practical AI Agents Builder Program",
+    "type": "program",
     "buyer_types": [
-      "b2b"
+      "b2c"
     ],
     "one_liner": {
-      "value": "Мы анализируем конкретную повторяющуюся задачу бизнеса и внедряем AI-агента или согласованную агентную систему с определённым объёмом, интеграциями, тестированием и передачей в эксплуатацию.",
+      "value": "Практическая программа для самостоятельного создания AI-агентов и команд: один месяц занятий, три месяца обратной связи.",
       "status": "verified",
-      "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-      "verified_at": "2026-11-19"
+      "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+      "verified_at": "2026-11-30"
     },
     "outcomes": [
       {
-        "value": "Один согласованный бизнес-процесс или несколько связанных процессов автоматизированы/поддерживаются AI в рамках выбранного пакета.",
+        "value": "Участник изучает основы архитектуры AI-агентов, инструментов, API, контекста и мультиагентного взаимодействия.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Клиент получает описанную в предложении конфигурацию, подключённые согласованные интеграции, тестирование, развёртывание и передачу.",
+        "value": "Участник проходит один месяц занятий три раза в неделю по одному часу.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Участник получает обратную связь и поддержку в течение трёх месяцев по вопросам применения изученного материала.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Участник развивает навыки, необходимые для создания собственной команды AI-агентов или прототипа AI-компании.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "AI Sales Manager доступен как рабочая демонстрация обработки входящих обращений, квалификации, эскалации и записи; конкретное поведение в клиентском бизнесе настраивается отдельно.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Фактические показатели улучшений измеряются по согласованным данным после запуска; конкретный рост выручки, конверсии или ROI не гарантируется.",
+        "value": "Навыки могут применяться в личных проектах, автоматизации бизнеса или потенциальной коммерческой работе; трудоустройство, клиенты, заработок и бизнес-результат не гарантируются.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -99,43 +105,43 @@
     ],
     "includes": [
       {
-        "value": "Discovery текущего процесса, его участников, используемых систем и желаемого результата.",
+        "value": "Один месяц занятий.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Три живых занятия в неделю по одному часу в течение одного месяца.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Три месяца поддержки и обратной связи; канал, график и точка отсчёта уточняются владельцем.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Доступ к видеоматериалам программы на 6 месяцев с момента предоставления доступа.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Письменное описание объёма, интеграций, границ и критериев приёмки.",
+        "value": "Одно бесплатное повторное участие в следующем потоке.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Практические задания и работа с архитектурой, агентными ролями, инструментами, API и интеграциями в пределах утверждённой программы.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Настройка согласованных AI-агентов и стандартных интеграций в пределах пакета.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Подключение предоставленной клиентом базы знаний и правил принятия решений.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Тестирование согласованных сценариев, развёртывание и передача.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Документация и обучение ответственного сотрудника в пределах пакета.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "30-дневная гарантия на исправление дефектов нашей реализации после приёмки.",
+        "value": "Командное обучение и разбор вопросов в рамках расписания текущего потока.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -143,49 +149,37 @@
     ],
     "excludes": [
       {
-        "value": "Неограниченная автоматизация всех процессов компании.",
+        "value": "Гарантированное трудоустройство, гарантированный доход, фиксированное количество клиентов или обещание быстрого заработка.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Неуказанные агенты, каналы, интеграции, функции, бизнес-процессы или подразделения.",
+        "value": "Done-for-you внедрение AI в бизнес участника; это отдельный B2B продукт AI Implementation.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Разработка новой CRM/ERP, массовая миграция или очистка больших массивов данных.",
+        "value": "Неограниченное индивидуальное менторство, персональная разработка проекта за участника или бессрочная поддержка после курса.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Сложные нестандартные API, недокументированные интерфейсы и отдельные backend-сервисы без дополнительной оценки.",
+        "value": "Обещание освоить все существующие AI-технологии или гарантированно построить прибыльную компанию.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Телефонный голосовой AI, массовые исходящие кампании и полноценная аналитическая платформа, если они не включены в письменный объём.",
+        "value": "Платные подписки, API, модели, хостинг и сторонние сервисы, если конкретный поток письменно не объявил их включёнными.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Расходы на сторонние модели, API, мессенджеры, лицензии, хостинг и инфраструктуру, если они отдельно не перечислены в предложении.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Новые функции и существенные изменения после утверждения требований; они оформляются как дополнительный объём.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Гарантированный рост выручки, конверсии, ROI, полностью автономная работа или отсутствие ошибок AI.",
+        "value": "Сертификат, трудоустройство, стажировка или доступ к вакансиям, если это отдельно не объявлено владельцем.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -193,35 +187,35 @@
     ],
     "prerequisites": [
       {
-        "value": "Клиент назначает владельца процесса и ответственного контактного человека.",
+        "value": "Участнику нужен компьютер и стабильный доступ к интернету для практической работы.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Клиент предоставляет актуальные данные, FAQ, коммерческие правила, материалы базы знаний и тестовые сценарии.",
+        "value": "Участник готов посещать занятия и самостоятельно практиковаться.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Уровень программирования, обязательные инструменты, аккаунты и список возможных платных сервисов публикуются для конкретного потока; Daniyar не должен утверждать, что курс подходит абсолютно без технического опыта, если это не указано в объявлениях потока.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Клиент предоставляет необходимые доступы и API-права к согласованным системам.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Стороны письменно согласуют каналы, процессы, интеграции, критерии приёмки, график, цену и платёжные этапы до начала разработки.",
+        "value": "Участник самостоятельно обеспечивает необходимые устройства и внешние аккаунты, если иное явно не указано в условиях потока.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       }
     ],
     "support": {
-      "value": "Внедрение включает 30-дневную гарантию на дефекты после приёмки. Постоянный мониторинг и операционное сопровождение не включены автоматически и оформляются отдельно. Точные часы, каналы поддержки, лимиты, сроки реакции и SLA должны быть в отдельном письменном соглашении. Не обещать поддержку 24/7. Отдельные ежемесячные Care-подписки пока не являются утверждёнными к продаже продуктами. Диапазоны Starter Care 5 000–8 000, Business Care 12 000–20 000 и Enterprise Care от 30 000 сом/месяц являются предварительными ориентирами стратегии и не должны предлагаться или цитироваться Daniyar до отдельного утверждения состава, часов, лимитов, SLA и цены.",
+      "value": "Три месяца поддержки и обратной связи. Канал, график и точка отсчёта подтверждаются владельцем; не обещать бессрочное или индивидуальное менторство.",
       "status": "verified",
-      "source": "Owner-approved operating policy recorded 2026-11-19.",
-      "verified_at": "2026-11-19"
+      "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+      "verified_at": "2026-11-30"
     },
     "status": "active"
   },
@@ -235,113 +229,37 @@
     "tax_behavior": "varies",
     "plans": [
       {
-        "id": "ai-starter",
-        "name": "AI Starter — ready-made solution or custom standard automation",
+        "id": "ai-academy-cohort",
+        "name": "AI Academy — practical program",
         "billing_period": "one_time",
         "price": {
-          "value": 79000,
+          "value": 30000,
           "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19",
-          "notes": "Стартовая цена от 79 000 KGS. Не является безусловной фиксированной ценой для любого проекта; окончательная сумма зависит от согласованного объёма и указана в owner-approved предложении."
+          "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+          "verified_at": "2026-11-30",
+          "notes": "Owner-approved fixed total: 30,000 KGS."
         },
         "setup_fee": {
           "value": 0,
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19",
-          "notes": "Отдельная плата за setup не начисляется поверх согласованной цены пакета, если предложение явно не перечисляет дополнительные работы/расходы."
+          "notes": "Отдельная плата за регистрацию/setup не предусмотрена поверх утверждённой цены, если владелец письменно не объявит дополнительные расходы."
         },
         "minimum_term": {
-          "value": "Разовый проект внедрения по согласованному предложению; подписка не обязательна. Ежемесячное сопровождение — отдельное соглашение.",
+          "value": "Один месяц занятий, три месяца поддержки, шесть месяцев доступа к урокам и одно бесплатное повторное участие в следующем потоке.",
           "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
+          "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+          "verified_at": "2026-11-30"
         },
         "cancellation": {
-          "value": "Отмена проекта и последствия прекращения работ определяются подписанным предложением/договором и применимыми требованиями. Daniyar не обещает возврат или конкретную сумму удержания; передаёт запрос владельцу.",
+          "value": "Отмена участия, пропуски занятий и прекращение участия регулируются опубликованными условиями конкретного потока и применимыми требованиями. Daniyar не обещает возврат или перенос; запрос передаётся владельцу.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         "refund": {
-          "value": "Универсальная гарантия возврата не заявляется. Возвраты и расчёты определяются подписанным договором и применимыми требованиями; решение принимает уполномоченный человек.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "status": "active"
-      },
-      {
-        "id": "ai-business",
-        "name": "AI Business — one department / business function",
-        "billing_period": "one_time",
-        "price": {
-          "value": 199000,
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19",
-          "notes": "Стартовая цена от 199 000 KGS. Включает до трёх связанных процессов в рамках одного отдела/бизнес-функции в соответствии с утверждённой спецификацией; окончательная цена фиксируется в предложении."
-        },
-        "setup_fee": {
-          "value": 0,
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19",
-          "notes": "Отдельная плата за setup не начисляется поверх согласованной цены пакета, если предложение явно не перечисляет дополнительные работы/расходы."
-        },
-        "minimum_term": {
-          "value": "Разовый проект внедрения по согласованному предложению; подписка не обязательна. Ежемесячное сопровождение — отдельное соглашение.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "cancellation": {
-          "value": "Отмена проекта и последствия прекращения работ определяются подписанным предложением/договором и применимыми требованиями. Daniyar не обещает возврат или конкретную сумму удержания; передаёт запрос владельцу.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "refund": {
-          "value": "Универсальная гарантия возврата не заявляется. Возвраты и расчёты определяются подписанным договором и применимыми требованиями; решение принимает уполномоченный человек.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "status": "active"
-      },
-      {
-        "id": "ai-enterprise",
-        "name": "AI Enterprise — custom-scoped engagement",
-        "billing_period": "custom",
-        "price": {
-          "value": 499000,
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19",
-          "notes": "Стартовый ориентир от 499 000 KGS; верхней фиксированной границы нет. Итоговая цена определяется индивидуальным discovery, архитектурой, этапами, рисками и owner-approved предложением."
-        },
-        "setup_fee": {
-          "value": 0,
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19",
-          "notes": "Setup и отдельные расходы перечисляются в индивидуальном предложении; не добавлять скрытые сборы."
-        },
-        "minimum_term": {
-          "value": "Индивидуальный проект с этапами, сроками и обязательствами, определёнными в подписанном предложении/договоре.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "cancellation": {
-          "value": "Индивидуальные условия прекращения работ указываются в договоре. Daniyar не согласовывает отмену или возврат; передаёт запрос владельцу.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "refund": {
-          "value": "Возврат и финансовые последствия регулируются индивидуальным договором и применимыми требованиями; решение уполномоченного человека.",
+          "value": "Универсальная гарантия возврата не заявляется. Возврат рассматривается владельцем по опубликованным условиям потока и применимым требованиям; Daniyar не принимает решение и не обещает сумму.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
@@ -351,7 +269,7 @@
     ],
     "payment_methods": [
       {
-        "value": "Только платёжные инструкции/QR-код, предоставленные владельцем или уполномоченным человеком. Клиент может отправить чек; фактическое поступление денег проверяет человек независимо, затем вручную обновляет CRM/статус. Daniyar не подтверждает оплату по одному изображению чека.",
+        "value": "Платёжные инструкции/QR-код предоставляются владельцем или уполномоченным человеком. Участник может отправить чек; фактическое поступление денег проверяет человек независимо и вручную подтверждает зачисление. Daniyar не подтверждает оплату по одному изображению чека.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -378,14 +296,14 @@
         "verified_at": "2026-11-19"
       },
       "stacking": {
-        "value": "Скидки и комбинирование скидок не разрешены без отдельного письменного решения владельца; стандартная политика Daniyar — скидку не предлагать.",
+        "value": "Стандартная цена — 30 000 KGS. Скидки и их комбинирование требуют отдельного решения владельца.",
         "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
       },
       "conditions": [
         {
-          "value": "Любое исключение, скидка, рассрочка или изменение платёжных условий требует письменного owner approval.",
+          "value": "Любая специальная цена, рассрочка, возврат или нестандартное условие требует письменного owner approval.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
@@ -409,31 +327,25 @@
   "qualification": {
     "fit_criteria": [
       {
-        "value": "У бизнеса есть конкретный повторяющийся, высокочастотный или затратный по времени процесс, который можно описать и проверить.",
+        "value": "Человек хочет научиться самостоятельно создавать AI-агентов и мультиагентные системы, а не только использовать готового бота.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Процесс связан с продажами, обращениями клиентов, записью, отчётностью или внутренними операциями.",
+        "value": "Готов участвовать в занятиях и применять материал самостоятельно.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Хочет создать собственный практический проект, команду агентов или прототип AI-продукта.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "В разговоре участвует владелец бизнеса или уполномоченный руководитель, который может утвердить объём и бюджет.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Клиент готов предоставить доступ к системам, данные и ответственного за внедрение.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Клиент готов согласовать критерии приёмки и разделение полномочий между AI и человеком.",
+        "value": "Понимает, что программа даёт знания и практику, а не гарантирует трудоустройство или конкретный доход.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -441,56 +353,47 @@
     ],
     "disqualifiers": [
       {
-        "value": "Покупатель требует автоматизировать «всё» без определения конкретного процесса и согласованного объёма.",
+        "value": "Человек хочет, чтобы компания внедрила решение в его бизнес вместо обучения; ему следует предложить отдельный разговор об AI Implementation.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Покупатель требует гарантированного дохода, ROI, конверсии или полностью автономной работы без человеческого контроля.",
+        "value": "Человек ожидает гарантированный заработок, трудоустройство, клиентов или бизнес-успех.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Необходимая система недоступна через поддерживаемый или разрешённый способ интеграции.",
+        "value": "Подтверждённое существенное несоответствие опубликованным условиям участия; неизвестное расписание само по себе не дисквалифицирует.",
         "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
       },
       {
-        "value": "Запрос требует незаконных действий, нарушения правил платформы или обработки данных без необходимого основания.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Клиент не готов предоставить необходимые доступы, данные или ответственного представителя.",
+        "value": "Человек требует индивидуальное внедрение, неограниченное личное менторство или условия, отсутствующие в программе.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       }
     ],
     "required_fields": [
-      "business_name_or_type",
-      "industry",
-      "process_to_automate",
-      "current_process_and_tools",
-      "pain_or_cost_of_current_process",
-      "desired_outcome",
-      "decision_role",
-      "timeline"
+      "learning_goal",
+      "current_experience",
+      "builder_or_business_goal",
+      "preferred_language",
+      "availability_for_live_sessions"
     ],
     "decision_roles": [
       {
-        "value": "Решение принимает владелец бизнеса или уполномоченный руководитель; технический контакт подтверждает доступы и ограничения систем; владелец бюджета утверждает коммерческое предложение.",
+        "value": "Покупатель — сам участник либо человек, который оплачивает его участие. Для несовершеннолетнего вопрос допуска и согласия передаётся владельцу; автоматическое зачисление запрещено.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       }
     ],
     "service_area": {
-      "value": "Первичный рынок — Бишкек и Кыргызстан. Другие регионы, Казахстан, Узбекистан и международные проекты рассматриваются индивидуально после проверки языка, каналов, интеграций, правовых требований и возможности поддержки.",
+      "value": "Первоначальные потоки ориентированы на Кыргызстан. Формат (онлайн/очно), место, даты и возможность участия из других стран объявляются для каждого потока владельцем; Daniyar не должен предполагать их.",
       "status": "verified",
       "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
       "verified_at": "2026-11-19"
@@ -498,67 +401,66 @@
   },
   "discovery": {
     "required_fields": [
-      "industry",
-      "business_context",
-      "process_description",
-      "current_workflow",
-      "pain_points",
-      "desired_outcome",
-      "volume_or_frequency",
-      "current_tools",
-      "decision_role",
-      "number_of_processes",
-      "number_of_teams_or_departments",
-      "required_channels",
-      "systems_and_integrations",
-      "security_or_compliance_constraints"
+      "learning_goal"
     ],
     "optional_fields": [
-      "required_integrations",
-      "data_sources",
-      "team_size",
-      "timeline",
+      "coding_background",
+      "tools_already_used",
+      "project_idea",
+      "business_niche",
       "budget_range",
-      "API_documentation",
-      "data_quality",
-      "internal_process_owner"
+      "current_experience",
+      "preferred_language",
+      "availability_for_live_sessions"
     ],
     "recommendation_rules": [
       {
-        "value": "Starter: один определённый бизнес-процесс, одна агентная роль, один канал и до двух стандартных интеграций; доступность API подтверждается до предложения.",
+        "value": "Рекомендовать AI Academy людям, которые хотят самостоятельно учиться проектировать и создавать AI-агентов или команды агентов.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Starter продаётся двумя способами: готовое решение из каталога (первый приоритет — AI Sales Manager) или стандартная индивидуальная автоматизация одной задачи, если она укладывается в ограничения.",
+        "value": "Если человек хочет готовое решение для своей компании, не продавать ему Academy; направить в отдельную B2B беседу по AI Implementation.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Business: до трёх связанных процессов внутри одного отдела или бизнес-функции; до трёх агентных ролей при необходимости, до двух каналов и до пяти стандартных интеграций.",
+        "value": "Полная фиксированная цена — 30 000 KGS. Сообщать после релевантной ценности либо сразу по прямому запросу; не обещать неутверждённые скидки или рассрочки.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Один месяц занятий три раза в неделю по одному часу; три месяца поддержки и обратной связи.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Доступ к урокам 6 месяцев; одно бесплатное повторное участие в следующем потоке. Даты и расписание подтверждает владелец.",
+        "status": "verified",
+        "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+        "verified_at": "2026-11-30"
+      },
+      {
+        "value": "Не смешивать Academy и Implementation в одной презентации; сначала определить, хочет ли человек учиться или получить готовое внедрение.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Business не охватывает несколько независимых отделов. Если нужны продажи плюс финансы/HR/бухгалтерия или другие отдельные функции, оценивать Enterprise.",
+        "value": "Не обещать работу, доход, клиентов, сертификат или гарантированный запуск компании.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Enterprise: несколько отделов, критичные системы, индивидуальная архитектура, сложные API, безопасность, аудит или специальные SLA; только индивидуальное discovery и письменная смета.",
+        "value": "Не задавать лишних вопросов после определения цели. Связать цель с подтверждённой возможностью, предложить программу и конкретное оформление; при готовности к покупке сразу перейти к согласованной оплате.",
         "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Не рекомендовать более дорогой пакет, если задача полностью помещается в более простой. При неясной технической реализуемости не давать фиксированную цену до оценки.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
+        "source": "Owner-approved commercial direction, 2026-11-30.",
+        "verified_at": "2026-11-30"
       }
     ]
   },
@@ -569,37 +471,31 @@
     "stats": [],
     "prohibited_claims": [
       {
-        "value": "Не обещать увеличение выручки, конверсии, прибыли, конкретный ROI или срок окупаемости без измеренного и разрешённого кейса.",
+        "value": "Не обещать трудоустройство, стажировку, клиентов, доход, конкретную выручку или возврат инвестиций.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Не заявлять, что AI полностью заменит сотрудников или никогда не ошибается.",
+        "value": "Не заявлять, что участник гарантированно создаст прибыльную AI-компанию.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Не выдумывать клиентов, логотипы, отзывы, кейсы, цифры, сертификаты или результаты.",
+        "value": "Не утверждать, что курс охватывает все AI-технологии или подходит любому уровню без проверки prerequisites.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Не утверждать, что все мессенджеры, CRM и API уже интегрированы.",
+        "value": "Не придумывать отзывы, сертификаты, статистику трудоустройства, доходов или кейсы выпускников.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Не обещать SLA, поддержку 24/7, время ответа человека или сроки запуска без подтверждённого предложения.",
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      {
-        "value": "Не заявлять, что платёж, бронирование, CRM-запись или handoff завершены без подтверждения соответствующего инструмента.",
+        "value": "Не называть даты, количество мест, формат, площадку или расписание будущего потока, пока владелец их не объявил.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -607,84 +503,89 @@
     ]
   },
   "fulfillment": {
-    "mode": "quote",
+    "mode": "direct_purchase",
     "delivery": {
-      "value": "После discovery клиент получает письменный объём и предложение. После согласования, подписания необходимых документов и подтверждения платёжного этапа выполняются настройка, интеграции, тестирование, развёртывание, передача и обучение. Ориентировочные сроки: Starter 2–3 недели; Business 4–6 недель после получения доступов и утверждения требований; Enterprise — индивидуально.",
+      "value": "После подтверждения условий и оплаты: один месяц занятий три раза в неделю по одному часу, три месяца обратной связи, шесть месяцев доступа к урокам и одно бесплатное повторное участие в следующем потоке.",
       "status": "verified",
-      "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-      "verified_at": "2026-11-19"
+      "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+      "verified_at": "2026-11-30"
     },
     "booking": {
       "required": false,
       "calendar_id": {
-        "value": "Основной календарь владельца juman.kg.agent@gmail.com используется для консультаций/встреч по просьбе клиента; не является календарём клиента и не означает автоматическую запись в системы клиента.",
+        "value": "Не применяется к стандартному зачислению в Academy: обязательная консультация или бронирование не требуется. Календарь владельца может использоваться только для отдельной встречи, если владелец её предложит.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       "duration_minutes": {
-        "value": 20,
+        "value": 0,
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
+        "verified_at": "2026-11-19",
+        "notes": "0 = не применяется; booking.required=false для стандартной регистрации на курс."
       },
       "timezone": {
-        "value": "Asia/Bishkek",
+        "value": "Asia/Bishkek — часовой пояс владельца и расписания, если иной пояс не указан в объявлении конкретного потока.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       "slot_interval_minutes": {
-        "value": 30,
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      "buffer_before_minutes": {
-        "value": 10,
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      "buffer_after_minutes": {
-        "value": 10,
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      "availability_window_days": {
-        "value": 14,
-        "status": "verified",
-        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-        "verified_at": "2026-11-19"
-      },
-      "offer_slot_count": {
-        "value": 3,
+        "value": 0,
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19",
-        "notes": "Предлагать до трёх фактических свободных слотов, возвращённых календарным инструментом; не создавать слоты вручную."
+        "notes": "0 = не применяется; курс не продаётся через бронирование консультационного слота."
+      },
+      "buffer_before_minutes": {
+        "value": 0,
+        "status": "verified",
+        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+        "verified_at": "2026-11-19",
+        "notes": "0 = не применяется; бронирование не требуется."
+      },
+      "buffer_after_minutes": {
+        "value": 0,
+        "status": "verified",
+        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+        "verified_at": "2026-11-19",
+        "notes": "0 = не применяется; бронирование не требуется."
+      },
+      "availability_window_days": {
+        "value": 0,
+        "status": "verified",
+        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+        "verified_at": "2026-11-19",
+        "notes": "0 = не применяется; даты потока публикуются владельцем."
+      },
+      "offer_slot_count": {
+        "value": 0,
+        "status": "verified",
+        "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+        "verified_at": "2026-11-19",
+        "notes": "0 = не применяется; места в потоке подтверждает владелец, не календарный инструмент."
       },
       "reschedule_policy": {
-        "value": "Изменять встречу только по явной просьбе клиента; сначала проверить реальные свободные слоты и использовать calendar tool.",
+        "value": "Не применяется к стандартной регистрации. Перенос участия между потоками или индивидуальные исключения решает владелец по опубликованным условиям.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       "cancellation_policy": {
-        "value": "Отменять встречу только после явной просьбы и успешного подтверждения calendar tool; сообщать об отмене после результата инструмента.",
+        "value": "Не применяется к календарному бронированию; отмена обучения регулируется опубликованными условиями потока и применимыми требованиями.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       "no_show_policy": {
-        "value": "Не предполагать причину пропуска. Не начислять штраф и не обещать повторную встречу; предложить повторную запись только в рамках запроса клиента.",
+        "value": "Не применять правила no-show календарной встречи к обучению. Пропуски занятий и возможность повторного участия регулируются правилами Academy.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
       },
       "reminder_policy": {
-        "value": "Не обещать автоматические напоминания, если соответствующий messaging/reminder инструмент не подтверждён. Использовать только реально доступную функцию календаря.",
+        "value": "Не обещать автоматические напоминания о занятиях, если для конкретного потока не настроен и не подтверждён messaging-инструмент; расписание сообщается в owner-approved материалах.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -692,9 +593,9 @@
       "external_link_allowed": false
     },
     "proposal": {
-      "required": true,
+      "required": false,
       "template_id": {
-        "value": "Письменное коммерческое предложение формируется вручную владельцем/ответственным сотрудником; автоматический template ID и proposal-generation adapter не настроены.",
+        "value": "Не применяется к стандартной регистрации; владелец предоставляет описание и условия конкретного потока.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -706,9 +607,9 @@
         "verified_at": "2026-11-19",
         "notes": "0 = универсальный срок не установлен; срок указывается в каждом письменном предложении владельцем."
       },
-      "approval_required": true,
+      "approval_required": false,
       "approval_role": {
-        "value": "Владелец бизнеса; технический руководитель утверждает архитектуру, зависимости и критерии приёмки.",
+        "value": "Не применяется к стандартной регистрации; любые исключения утверждает владелец Academy.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -731,19 +632,19 @@
     "approval_matrix": [
       {
         "condition": {
-          "value": "Any discount, price exception, installment or non-standard payment term.",
+          "value": "Any discount, installment, refund, cancellation exception or special enrollment term.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         "approver": {
-          "value": "Juman Nizamidinov / business owner.",
+          "value": "Juman Nizamidinov / Academy owner.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         "channel": {
-          "value": "Internal Kanban handoff to coordinator assignee `default`; owner approval must be recorded before an offer is changed.",
+          "value": "Internal Kanban handoff to coordinator assignee `default`; owner approval recorded before changing the offer.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
@@ -751,19 +652,19 @@
       },
       {
         "condition": {
-          "value": "Scope change, additional process, channel, integration, custom API, or delivery date exception.",
+          "value": "A question about syllabus, prerequisites, session format, cohort date, venue, capacity or certificate not stated in the current cohort announcement.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         "approver": {
-          "value": "Business owner and technical lead.",
+          "value": "Academy owner / instructor.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         "channel": {
-          "value": "Internal Kanban handoff; updated written proposal required.",
+          "value": "Internal Kanban handoff; use only owner-confirmed cohort information.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
@@ -771,39 +672,19 @@
       },
       {
         "condition": {
-          "value": "Refund, cancellation, complaint, contract change, legal/privacy request or payment verification.",
+          "value": "A person under 18, a legal/privacy request, complaint or payment verification.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         "approver": {
-          "value": "Business owner or authorized human operator; legal/accounting reviewer when appropriate.",
+          "value": "Academy owner or authorized human; legal/accounting reviewer when appropriate.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         "channel": {
-          "value": "Internal Kanban handoff; agent does not decide or execute the request.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        }
-      },
-      {
-        "condition": {
-          "value": "AI Enterprise request or a project with several departments, critical systems, security or compliance requirements.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "approver": {
-          "value": "Business owner and technical lead.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "channel": {
-          "value": "Human discovery and owner-approved written proposal.",
+          "value": "Internal Kanban handoff; no automated decision.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
@@ -812,25 +693,25 @@
     ],
     "verified_scarcity": [],
     "competitor_policy": {
-      "value": "Do not disparage competitors or claim superiority without current, sourced, directly comparable evidence. Compare only verified scope, process and terms.",
+      "value": "Do not disparage other courses or claim market superiority without current, sourced, comparable evidence.",
       "status": "verified",
       "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
       "verified_at": "2026-11-19"
     },
     "custom_terms": {
-      "value": "Daniyar may explain standard package boundaries. Any non-standard scope, SLA, response time, discount, payment schedule, refund or legal term must be approved by the owner and recorded in the written proposal.",
+      "value": "Daniyar may explain the approved format: One month of classes, three sessions per week; three months of feedback/support; six months of lesson access; one free repeat in the next cohort. Discounts, installments, refunds and custom terms require owner approval.",
       "status": "verified",
-      "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-      "verified_at": "2026-11-19"
+      "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+      "verified_at": "2026-11-30"
     },
     "contract_policy": {
-      "value": "The agent does not draft, modify or accept contracts. Work starts only after the owner-approved written scope and applicable agreement are accepted and payment milestones are confirmed by an authorized human.",
+      "value": "No employment, income or business outcome is guaranteed. Enrollment conditions are those published and approved by the Academy owner for the actual cohort; Daniyar does not draft or amend legal terms.",
       "status": "verified",
       "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
       "verified_at": "2026-11-19"
     },
     "call_recording_policy": {
-      "value": "This offer is text-first; Daniyar does not claim to record calls. Any separate recording requires explicit notice/consent, approved tooling and an owner-approved retention policy.",
+      "value": "The education offer is text-first; do not claim calls are recorded. Any separate recording requires explicit notice/consent and an approved retention policy.",
       "status": "verified",
       "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
       "verified_at": "2026-11-19"
@@ -838,19 +719,13 @@
     "negotiation": {
       "tradables": [
         {
-          "value": "Discovery meeting time, only from actual calendar availability and after buyer agreement.",
+          "value": "Cohort choice and attendance planning, subject to published cohort schedule and available places.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         {
-          "value": "Implementation milestones and sequencing when the owner and technical lead approve them.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        {
-          "value": "Optional scope additions only through a separately priced and owner-approved change proposal.",
+          "value": "Project direction, provided it fits the program and the instructor approves its scope.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
@@ -858,38 +733,32 @@
       ],
       "non_negotiables": [
         {
-          "value": "No discount or price exception without owner approval.",
+          "value": "No guaranteed employment, income, clients, revenue or business success.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         {
-          "value": "The stated process/channel/integration limits cannot be exceeded silently.",
+          "value": "One month of classes and three months of feedback; not unlimited private mentoring.",
           "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
+          "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+          "verified_at": "2026-11-30"
         },
         {
-          "value": "Third-party API, model, messaging, hosting and infrastructure costs are disclosed separately or included only when explicitly listed in the proposal.",
+          "value": "Six months of lesson access and one free repeat in the next cohort.",
           "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
+          "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+          "verified_at": "2026-11-30"
         },
         {
-          "value": "No guaranteed sales uplift, ROI, conversion rate, error-free model output or replacement of all sales staff.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        {
-          "value": "No claim of completed payment, CRM write, booking or handoff without the corresponding successful tool result.",
+          "value": "No discount, installment, refund exception or special condition without owner approval.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         }
       ],
       "walk_away": {
-        "value": "If the buyer demands an unsupported integration, unlawful action, unbounded scope, guaranteed ROI, or a commitment outside approved authority, do not sell or promise it; explain the limitation and route to the owner.",
+        "value": "If a person requires a guaranteed job/income, an unconfirmed curriculum, a schedule that is not published, or conditions outside the approved program, explain the limitation and route to the owner without pressure.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -899,32 +768,32 @@
   "sales_guidance": {
     "segments": [
       {
-        "id": "ecommerce-smb",
-        "name": "E-commerce and SMB sales teams",
+        "id": "builders",
+        "name": "Builders and aspiring AI automation specialists",
         "description": {
-          "value": "Small and medium-sized businesses or online sellers receiving recurring inbound customer and sales enquiries.",
+          "value": "People who want to learn to design, build and manage AI agents and multi-agent systems through guided practical work.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         "buyer_types": [
-          "b2b"
+          "b2c"
         ],
         "fit_signals": [
           {
-            "value": "Regular inbound leads across one or more channels.",
+            "value": "Wants to build an agent or agent team independently.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
           },
           {
-            "value": "Employees repeatedly answer similar questions or qualify leads manually.",
+            "value": "Can attend classes and practice independently with feedback.",
             "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
+            "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+            "verified_at": "2026-11-30"
           },
           {
-            "value": "Owner can provide accurate product/pricing information and authorize system access.",
+            "value": "Is interested in practical implementation rather than only using consumer AI tools.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
@@ -932,19 +801,13 @@
         ],
         "typical_pains": [
           {
-            "value": "Slow first response while staff are busy.",
+            "value": "Has experimented with AI tools but wants to understand architecture, tools and integrations.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
           },
           {
-            "value": "Repeated manual answers and qualification.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Leads are lost or passed to staff without consistent context.",
+            "value": "Needs a structured path from isolated prompts to a working agent system.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
@@ -952,53 +815,47 @@
         ],
         "buying_triggers": [
           {
-            "value": "Growing inbound message volume.",
+            "value": "Has a practical project idea.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
           },
           {
-            "value": "Hiring or training sales staff is costly or slow.",
+            "value": "Wants to build a personal AI-agent team or explore a future AI business.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
           },
           {
-            "value": "Owner wants a controlled first automation with clear scope.",
+            "value": "Wants hands-on guided learning.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
           }
         ],
-        "default_motion": "quote"
+        "default_motion": "direct_purchase"
       },
       {
-        "id": "service-businesses",
-        "name": "Service businesses with appointment-led sales",
+        "id": "technical-founders",
+        "name": "Technical founders and creators",
         "description": {
-          "value": "Businesses that receive enquiries, qualify customer needs and arrange consultations, appointments or bookings.",
+          "value": "People with a product or business idea who want to build AI-powered capabilities themselves.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
         },
         "buyer_types": [
-          "b2b"
+          "b2c"
         ],
         "fit_signals": [
           {
-            "value": "Recurring questions and booking requests.",
+            "value": "Has a concrete use case or prototype idea.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
           },
           {
-            "value": "A defined calendar or appointment process exists.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "The business can state when a human must take over.",
+            "value": "Is prepared to work hands-on and learn through a practical project.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
@@ -1006,19 +863,13 @@
         ],
         "typical_pains": [
           {
-            "value": "Manual appointment coordination.",
+            "value": "Needs to connect AI models to tools and real systems.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
           },
           {
-            "value": "Customers wait for answers or confirmation.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Staff repeat the same pre-sale explanations.",
+            "value": "Needs to coordinate several agent roles reliably.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
@@ -1026,99 +877,13 @@
         ],
         "buying_triggers": [
           {
-            "value": "High volume of inbound enquiries.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Missed calls/messages or delayed appointment handling.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Need for a consistent qualification and booking process.",
+            "value": "Wants to build an internal agent team or prototype an AI-enabled product.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
           }
         ],
-        "default_motion": "hybrid"
-      },
-      {
-        "id": "enterprise-sales",
-        "name": "Larger or more complex organizations",
-        "description": {
-          "value": "Organizations with multiple departments, critical business systems, advanced security, audit or custom integration needs.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "buyer_types": [
-          "b2b"
-        ],
-        "fit_signals": [
-          {
-            "value": "Several departments or systems are involved.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Security, permissions, auditability or governance is required.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "The buyer can involve a business owner and technical decision-maker.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          }
-        ],
-        "typical_pains": [
-          {
-            "value": "Fragmented processes and data.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Complex system dependencies.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Need for controlled phased deployment.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          }
-        ],
-        "buying_triggers": [
-          {
-            "value": "Company-wide automation program.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Critical processes need dedicated governance.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Legacy or private systems require custom integration.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          }
-        ],
-        "default_motion": "quote"
+        "default_motion": "direct_purchase"
       }
     ],
     "objection_guidance": [
@@ -1126,21 +891,15 @@
         "id": "price",
         "objection_type": "price",
         "guidance": {
-          "value": "Explain the published starting prices: Starter from 79,000 KGS, Business from 199,000 KGS and Enterprise from 499,000 KGS. Final price follows the written scope and integration assessment.",
+          "value": "Fixed total price: 30,000 KGS. One month of classes, three sessions per week; three months of feedback/support; six months of lesson access; one free repeat in the next cohort. Connect these benefits to the learner's goal; clarify the actual objection and reclose.",
           "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
+          "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+          "verified_at": "2026-11-30"
         },
         "evidence_ids": [],
         "avoid": [
           {
-            "value": "Do not promise the entire business will be automated for the package starting price.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          },
-          {
-            "value": "Do not offer discounts or installments without owner approval.",
+            "value": "Do not invent discounts, installments or limited-time offers.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
@@ -1148,29 +907,10 @@
         ]
       },
       {
-        "id": "timing",
-        "objection_type": "timing",
-        "guidance": {
-          "value": "Explain that indicative delivery windows are 2–3 weeks for Starter and 4–6 weeks for Business after required access/materials and scope approval. Enterprise is individually scheduled.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "evidence_ids": [],
-        "avoid": [
-          {
-            "value": "Do not promise a start date or deadline before technical assessment and resource approval.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          }
-        ]
-      },
-      {
-        "id": "trust",
+        "id": "income",
         "objection_type": "trust",
         "guidance": {
-          "value": "Offer a demonstration of the existing working AI Sales Manager and explain which capabilities are already demonstrated versus which integrations require client-specific implementation.",
+          "value": "The program teaches skills that can be applied to personal projects, business automation or future client work. Results depend on the learner's effort, experience, market and execution.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
@@ -1178,7 +918,7 @@
         "evidence_ids": [],
         "avoid": [
           {
-            "value": "Do not invent customer case studies, testimonials, client logos or measured savings.",
+            "value": "Never promise a specific income, guaranteed clients, employment or business success.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
@@ -1186,10 +926,10 @@
         ]
       },
       {
-        "id": "fit",
+        "id": "experience",
         "objection_type": "fit",
         "guidance": {
-          "value": "Recommend Starter for one well-defined process, Business for up to three connected processes within one department/business function, and Enterprise for broader or complex requirements.",
+          "value": "Ask about coding and AI experience and compare it with the published cohort prerequisites. If prerequisites are not stated for the current cohort, ask the owner rather than claiming no background is needed.",
           "status": "verified",
           "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
           "verified_at": "2026-11-19"
@@ -1197,7 +937,7 @@
         "evidence_ids": [],
         "avoid": [
           {
-            "value": "Do not force-fit multiple departments into Business.",
+            "value": "Do not claim the program is suitable for every beginner or that no technical background is required unless published for that cohort.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
@@ -1205,18 +945,18 @@
         ]
       },
       {
-        "id": "implementation",
-        "objection_type": "implementation",
+        "id": "format",
+        "objection_type": "need",
         "guidance": {
-          "value": "Explain the discovery, written scope, implementation, testing, deployment and handover stages. The customer supplies timely access, data and an accountable contact.",
+          "value": "One month of classes, three sessions per week; three months of feedback/support; six months of lesson access; one free repeat in the next cohort.",
           "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
+          "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+          "verified_at": "2026-11-30"
         },
         "evidence_ids": [],
         "avoid": [
           {
-            "value": "Do not claim every CRM, API or messaging channel is already integrated.",
+            "value": "Do not describe the program as a self-paced recorded course.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
@@ -1224,37 +964,18 @@
         ]
       },
       {
-        "id": "risk",
-        "objection_type": "risk",
+        "id": "repeat",
+        "objection_type": "other",
         "guidance": {
-          "value": "Describe the agreed test scenarios, 30-day defect warranty after acceptance and human escalation boundaries. Third-party outages and model uncertainty are not guaranteed away.",
+          "value": "One free repeat in the next cohort. Dates and schedule are confirmed by the owner.",
           "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
+          "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+          "verified_at": "2026-11-30"
         },
         "evidence_ids": [],
         "avoid": [
           {
-            "value": "Do not guarantee ROI, conversion uplift or zero errors.",
-            "status": "verified",
-            "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-            "verified_at": "2026-11-19"
-          }
-        ]
-      },
-      {
-        "id": "competitor",
-        "objection_type": "competitor",
-        "guidance": {
-          "value": "Compare only the documented scope, integration plan, ownership and commercial terms that the buyer can verify.",
-          "status": "verified",
-          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
-          "verified_at": "2026-11-19"
-        },
-        "evidence_ids": [],
-        "avoid": [
-          {
-            "value": "Do not disparage competitors or repeat unverified claims about their products.",
+            "value": "Do not promise a specific future cohort date or unlimited private mentoring.",
             "status": "verified",
             "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
             "verified_at": "2026-11-19"
@@ -1262,7 +983,54 @@
         ]
       }
     ],
-    "alternatives": []
+    "alternatives": [
+      {
+        "name": "AI Agent Implementation",
+        "category": "done-for-you B2B service",
+        "our_advantage": {
+          "value": "A business receives an implemented solution without needing to build the system itself.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        },
+        "our_tradeoff": {
+          "value": "It is a separate B2B implementation service and does not teach the buyer to build the solution independently.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        },
+        "source": {
+          "value": "Internal product distinction approved in Business Strategy v1.1.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        },
+        "last_checked": "2026-11-19"
+      },
+      {
+        "name": "Self-study and free tutorials",
+        "category": "self-study",
+        "our_advantage": {
+          "value": "A structured month of classes followed by access to three months of feedback/support (do not promise a specific support start date).",
+          "status": "verified",
+          "source": "Owner-confirmed AI Academy update, 2026-11-30.",
+          "verified_at": "2026-11-30"
+        },
+        "our_tradeoff": {
+          "value": "Self-study may cost less and offer more scheduling flexibility but requires the learner to organize practice independently.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        },
+        "source": {
+          "value": "General category distinction; not a competitor-specific performance claim.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        },
+        "last_checked": "2026-11-19"
+      }
+    ]
   },
   "handoff": {
     "routes": [
@@ -1531,6 +1299,39 @@
         }
       },
       {
+        "reason_code": "minor",
+        "destination": {
+          "value": "Внутренняя Kanban handoff card, assignee `default` (coordinator profile). Это внутренняя очередь, а не публичный телефон или email.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        },
+        "channel": {
+          "value": "Создание Kanban handoff card через daniyar-guard. Агент сообщает о передаче только после подтверждения успешного создания карточки.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        },
+        "hours": {
+          "value": "Публичные часы работы координатора не объявлены. Не обещать доступность человека в конкретное время.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        },
+        "response_time": {
+          "value": "SLA и гарантированное время ответа человека не утверждены. Не называть срок ответа.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        },
+        "fallback": {
+          "value": "Если handoff card не создана или инструмент недоступен, честно сообщить, что передача не подтверждена; не утверждать, что человек получил запрос; предложить владельцу/координатору проверить обращение.",
+          "status": "verified",
+          "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
+          "verified_at": "2026-11-19"
+        }
+      },
+      {
         "reason_code": "tool_failure",
         "destination": {
           "value": "Внутренняя Kanban handoff card, assignee `default` (coordinator profile). Это внутренняя очередь, а не публичный телефон или email.",
@@ -1631,10 +1432,10 @@
       }
     ],
     "required_fields": [
-      "buyer_goal",
+      "learner_goal",
       "verified_facts",
       "open_questions",
-      "requested_scope"
+      "requested_next_step"
     ],
     "automation_pause": true,
     "human_takeover_policy": {
@@ -1645,9 +1446,15 @@
     }
   },
   "follow_up": {
-    "allowed": false,
-    "basis": [],
-    "channels": [],
+    "allowed": true,
+    "basis": [
+      "buyer_requested",
+      "agreed_next_step",
+      "buyer_initiated_inquiry"
+    ],
+    "channels": [
+      "whatsapp"
+    ],
     "quiet_hours": {
       "start": "20:00",
       "end": "09:00",
@@ -1659,35 +1466,36 @@
       "wed",
       "thu",
       "fri",
-      "sat"
+      "sat",
+      "sun"
     ],
     "max_attempts_per_reason": {
-      "value": 0,
+      "value": 2,
       "status": "verified",
-      "source": "Owner-approved operating policy recorded 2026-11-19.",
-      "verified_at": "2026-11-19",
-      "notes": "0 = автоматические исходящие follow-up сообщения отключены до отдельного утверждения владельцем cadence и доступных инструментов."
+      "source": "Owner-provided Daniyar AGENTS.md, current operating rules, 2026-11-30.",
+      "verified_at": "2026-11-30",
+      "notes": "No more than two total follow-ups per stalled conversation; close-out counts. No marketing."
     },
     "max_attempts_per_conversation": {
-      "value": 0,
+      "value": 2,
       "status": "verified",
-      "source": "Owner-approved operating policy recorded 2026-11-19.",
-      "verified_at": "2026-11-19",
-      "notes": "0 = автоматические исходящие follow-up сообщения отключены до отдельного утверждения владельцем cadence и доступных инструментов."
+      "source": "Owner-provided Daniyar AGENTS.md, current operating rules, 2026-11-30.",
+      "verified_at": "2026-11-30",
+      "notes": "Maximum two total; stop on refusal, reply invalidates stale scheduled contact."
     },
     "min_interval_hours": {
-      "value": 0,
+      "value": 24,
       "status": "verified",
-      "source": "Owner-approved operating policy recorded 2026-11-19.",
-      "verified_at": "2026-11-19",
-      "notes": "0 = автоматические исходящие follow-up сообщения отключены до отдельного утверждения владельцем cadence и доступных инструментов."
+      "source": "Owner-provided Daniyar AGENTS.md, current operating rules, 2026-11-30.",
+      "verified_at": "2026-11-30",
+      "notes": "For agent-initiated successive follow-ups, at least 24 hours apart; explicit buyer-requested timing takes precedence only where permitted. Platform window and consent remain mandatory."
     },
     "close_out_after_days": {
       "value": 0,
       "status": "verified",
-      "source": "Owner-approved operating policy recorded 2026-11-19.",
-      "verified_at": "2026-11-19",
-      "notes": "0 = автоматические исходящие follow-up сообщения отключены до отдельного утверждения владельцем cadence и доступных инструментов."
+      "source": "Owner-provided Daniyar AGENTS.md, current operating rules, 2026-11-30.",
+      "verified_at": "2026-11-30",
+      "notes": "No extra close-out send after maximum attempts. Close internally; no standalone close-out cadence is authorized."
     },
     "opt_out_keywords": [
       "стоп",
@@ -1709,7 +1517,7 @@
         "verified_at": "2026-11-19"
       },
       {
-        "value": "Для AI Implementation: отрасль, описанный бизнес-процесс, текущие инструменты, объём/частота обращений, требуемый результат, список систем и контакт ответственного лица.",
+        "value": "Для AI Academy: цель обучения, текущий опыт, предпочтительный язык, готовность участвовать в живых занятиях и идея практического проекта.",
         "status": "verified",
         "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
         "verified_at": "2026-11-19"
@@ -1795,7 +1603,7 @@
     },
     "emergency_resources": [],
     "minors_policy": {
-      "value": "AI Implementation продаётся бизнесу через владельца или уполномоченного представителя. Если собеседник сообщает, что он несовершеннолетний, не согласовывать договор, оплату или доступ; передать вопрос владельцу.",
+      "value": "Daniyar не принимает оплату и не подтверждает зачисление лицу, сообщившему, что ему меньше 18 лет, без проверки владельцем требований к участию и необходимого согласия законного представителя.",
       "status": "verified",
       "source": "Owner instruction to complete and approve both Daniyar passports, current Business Strategy & Execution Plan v1.1, and owner-confirmed clarifications in this conversation; reviewed 2026-11-19.",
       "verified_at": "2026-11-19"
@@ -1830,19 +1638,19 @@
       "adapter_id": "adapter-payments_invoicing",
       "status": "not_implemented",
       "contract_version": "1.1.0",
-      "notes": "No automated payment/invoice adapter is available in this passport integration. Daniyar may send only owner-provided QR/payment instructions and receive a receipt; an authorized human independently verifies payment and updates the CRM/status. Never claim payment is confirmed from a receipt alone."
+      "notes": "No automated payment/invoice adapter is verified. Use owner-approved QR/manual receipt workflow only. Receipt review alone does not prove funds received; an authorized human verifies settlement before a won/paid status unless a separately approved verification source establishes settlement."
     },
     "crm_memory": {
       "adapter_id": "adapter-crm_memory",
       "status": "not_implemented",
       "contract_version": "1.1.0",
-      "notes": "No generic CRM/memory adapter is verified in this repository integration. Do not promise that data was written to CRM or query CRM state unless a separate deployed tool returns confirmation."
+      "notes": "Generic CRM adapter is not verified in this repository; use the authorized deployment CRM tools defined in AGENTS.md when exposed. Follow-up scheduling and dispatch follow the profile CRM card protocol. Do not claim state changes without tool confirmation."
     },
     "human_handoff": {
       "adapter_id": "daniyar-guard-kanban-handoff",
       "status": "degraded",
       "contract_version": "1.1.0",
-      "notes": "The generic human-handoff adapter is not implemented as a standalone passport tool. The deployed Daniyar guard has an internal Kanban-card route to coordinator assignee `default`; treat handoff as successful only when the card-creation action confirms success. Runtime route must be re-checked after deployment."
+      "notes": "Generic human-handoff adapter is not independently verified. Use the deployed authorized escalation route if exposed; a confirmed notification/card is not confirmed human ownership or takeover. Runtime ownership is separate."
     },
     "messaging_media": {
       "adapter_id": "adapter-messaging_media",
@@ -1852,48 +1660,54 @@
     }
   },
   "metadata": {
-    "owner": "Juman Nizamidinov — business owner",
+    "owner": "Juman Nizamidinov — Academy owner",
     "approved_by": "Juman Nizamidinov",
-    "approved_at": "2026-11-19",
+    "approved_at": "2026-11-30",
     "created_at": "2026-11-19",
-    "updated_at": "2026-11-19",
-    "source_of_truth": "Owner-approved Business Strategy & Execution Plan v1.1 in Notion, owner instructions in the 2026-11-19 conversation, and this versioned passport. Tool states reflect the repository/deployed Daniyar evidence; passport is not runtime-active until copied to the profile store, validated and published. Scope, prices and operational guardrails are approved for agent use. The unresolved list records owner/accountant/technical items that must not be improvised or promised by Daniyar.",
+    "updated_at": "2026-11-30",
+    "source_of_truth": "Owner-confirmed 2026-11-30 Academy terms: fixed 30,000 KGS; One month of classes, three sessions per week; three months of feedback/support; six months of lesson access; one free repeat in the next cohort. No employment or income guarantees. Unconfirmed cohort and support details remain owner-controlled. Current owner-provided AGENTS.md authorizes bounded inquiry/agreements follow-up through CRM; platform permission, consent, ownership and maximum two contacts remain mandatory.",
     "review_cycle_days": 30,
     "fictional": false,
     "changelog": [
       {
         "version": "1.0.0",
         "date": "2026-10-24",
-        "change": "Initial business passport draft."
+        "change": "Initial recorded-course draft."
       },
       {
         "version": "2.0.0",
         "date": "2026-11-04",
-        "change": "Separated B2B implementation from AI Academy; added working AI Sales Manager offer, separate support and sales guardrails."
+        "change": "Changed to separate live practical AI-builder education offer."
       },
       {
         "version": "2.1.0",
         "date": "2026-11-04",
-        "change": "Added Starter/Business/Enterprise draft architecture and separated Academy sales journey."
+        "change": "Separated Academy audience from implementation buyers and preserved intent-based routing."
       },
       {
         "version": "3.0.0",
         "date": "2026-11-19",
-        "change": "Owner-approved Business Strategy v1.1 alignment: Starter from 79,000 KGS, Business from 199,000 KGS, Enterprise from 499,000 KGS; complete package boundaries; QR/manual payment verification; proposal, handoff, follow-up, privacy and safety guardrails; Care tiers retained as paused estimates."
+        "change": "Owner-approved format and commercial update: two months; first month three 1-hour live sessions per week; second month real practical projects; 6-month video access; free repeat participation in later cohorts; price 50,000 KGS; no employment or income promises; QR/manual payment verification and complete sales/privacy/safety guardrails."
       },
       {
         "version": "3.0.1",
         "date": "2026-11-19",
-        "change": "Final v1.1 alignment: exact Starter/Business/Enterprise boundaries and prices; provisional Care plans excluded from quoteable plans; automated follow-up disabled pending approved cadence; quote expiry must be stated in the proposal; tax, refund and legal facts routed to owner/accountant; unresolved items explicitly documented."
+        "change": "Final Academy alignment: 2-month program; first month three 1-hour live sessions per week; second month real practical projects; 6-month video access; free repeat participation in subsequent cohorts; 50,000 KGS; no job/income promises; automated follow-up disabled; cohort/legal/payment details explicitly owner-controlled."
+      },
+      {
+        "version": "3.1.0",
+        "date": "2026-11-30",
+        "change": "Owner-confirmed pricing and format; minimum viable B2C discovery. Align bounded CRM follow-up and ownership/payment boundaries."
       }
     ]
   },
   "unresolved": [
-    "Юридическое наименование и регистрационные реквизиты должны быть предоставлены владельцем и включены в договор/счёт; Daniyar не называет их самостоятельно.",
-    "Применимый налоговый режим и точное налоговое отражение подтверждает бухгалтер/владелец для конкретной сделки; Daniyar не рассчитывает налог и не заявляет, что налог включён или исключён.",
-    "Юридически согласованные условия отмены, возврата, ответственности и обработки данных должны содержаться в актуальном договоре/уведомлении; Daniyar передаёт такие вопросы владельцу.",
-    "Публичный сайт, телефон и email поддержки не утверждены для раскрытия клиентам; не выдумывать контактные данные.",
-    "Платные Care-подписки не готовы к продаже: требуется отдельно утвердить содержание, часы поддержки, лимиты, SLA и цены.",
-    "Каждый канал и интеграция в клиентском проекте требуют отдельной технической проверки; наличие функции в каталоге не означает готовую интеграцию с любой CRM или платформой."
+    "Даты, дни недели, время начала занятий, онлайн/очный формат, площадка и наличие мест объявляются владельцем отдельно для каждого потока.",
+    "Точный уровень программирования, prerequisites, инструменты, аккаунты и возможные расходы на платные сервисы должны быть опубликованы для конкретного потока; Daniyar не делает предположений.",
+    "Точная рубрика проекта, критерии завершения, формат проверки и наличие сертификата не обещаются, пока владелец не опубликовал их.",
+    "Условия отмены, возврата и пропуска занятий должны быть опубликованы владельцем для конкретного потока; Daniyar не обещает возврат или перенос.",
+    "Юридическое лицо, регистрационные реквизиты и точное налоговое отражение подтверждаются владельцем/бухгалтером; агент не сообщает неподтверждённые реквизиты.",
+    "Платные инструменты, API, модели и инфраструктура не считаются включёнными в цену, если это прямо не объявлено владельцем для потока.",
+    "Точка отсчёта трёх месяцев поддержки, канал и график обратной связи уточняются владельцем; не обещать конкретный SLA."
   ]
 }

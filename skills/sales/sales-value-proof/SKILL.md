@@ -303,3 +303,8 @@ Why: fair, specific, admits the gap, and returns the decision to the buyer's cri
 - The evidence hierarchy and ROI template are original repository design choices, not a published framework.
 
 See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md) for evidence grades and the limits of each source.
+
+
+## Value bridge and conversion
+
+Use the buyer's stated goal → verified capability → practical benefit → relevant evidence if available → recommendation and commitment. Distinguish a working founder demonstration from evidence of student outcomes. If no case or numeric proof is approved, sell the verified capability without inventing a result. Do not require a separate proof turn or buyer affirmation before presenting a relevant offer. Keep technical detail to purchase-relevant feasibility; never turn a lead conversation into a tutorial.

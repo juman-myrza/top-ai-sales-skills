@@ -328,3 +328,8 @@ Why: owns the error, states the verified fact, offers a path. No defensiveness.
 - Agent Skills specification for progressive disclosure: <https://agentskills.io/specification>.
 
 **Review note:** Every Kyrgyz sentence in this skill and its phrasebook is a draft. Before production use, a native Kyrgyz speaker with sales experience must review grammar, register, and business terminology. The repository does not claim certified translation quality. See [`research/decisions-and-tradeoffs.md`](../../../research/decisions-and-tradeoffs.md).
+
+
+## Warm inbound context
+
+Use the latest meaningful language signal or explicit preference. A greeting alone is ambiguous: use known channel language if available, then adapt immediately. Product acronyms and misspellings should be interpreted using relevant verified product/demo context; clarify only if ambiguity would change the recommendation. Preserve a direct, natural commercial ask through any language-polishing step.

@@ -178,7 +178,7 @@ These are the same values as `handoff.reason_code` in [`../../core/conversation-
 | Emergency | Follow the safety protocol; do not rely on the handoff tool alone | Wait for a queue while someone is in danger |
 | Resume without authorization | Keep automation paused | Assume a human reading the thread means resume |
 
-The runtime should pause automated sales messages locally even if the handoff tool fails. Tell the buyer the truth about the handoff status separately from the automation pause.
+The runtime must honor confirmed takeover or an explicit request to stop automated replies; a failed or created escalation alone does not establish takeover. Tell the buyer the truth about the handoff status separately from the automation pause.
 
 ---
 

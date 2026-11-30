@@ -210,8 +210,9 @@ REQUIRED_PATHS = [
     "tools/adapters/passport-lookup/passport_lookup.py",
     "tools/adapters/passport-lookup/requirements.txt",
     "tenants/README.md",
-    "tenants/daniyar/passports/offers/ai-agent-implementation/1.0.0.json",
-    "tenants/daniyar/passports/offers/ai-agent-training/1.0.0.json",
+    "tenants/daniyar/passports/catalog.json",
+    "tenants/daniyar/passports/MIRROR.sha256",
+    "tenants/daniyar/passports/schema/passport.schema.json",
     "tools/schemas/tool-envelope.schema.json",
     "tools/schemas/example-envelopes.json",
     "tools/contracts/passport-lookup.md",
@@ -517,6 +518,11 @@ def check_tenant_passports() -> None:
             if not isinstance(offers_map, dict):
                 record("tenant-passport", f"{catalog_path.relative_to(ROOT)}: must contain an offers object")
             else:
+                if passports_dir.parent.name == "daniyar":
+                    for required_offer in ("ai-agent-implementation", "ai-agent-training"):
+                        bump()
+                        if required_offer not in offers_map:
+                            record("tenant-passport", f"{catalog_path.relative_to(ROOT)}: missing required offer {required_offer!r}")
                 for offer_id, offer_path in disk_offers.items():
                     entry = offers_map.get(offer_id)
                     bump()

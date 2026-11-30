@@ -132,7 +132,7 @@ Rules:
 - A recommendation is an action, not a stage. If the buyer is stuck between options, recommend; do not collect more data indefinitely.
 - If the barrier is adoption or implementation, the next action is to address that barrier, not to re-prove value.
 - If a scoped refusal removes one option, execute the remaining legitimate path instead of treating the whole conversation as over.
-- End every turn with a move (core contract §6.2). The move is often a question, but may be a recommendation or a close ask. Never end on bare information.
+- End every active sales turn with a move (core contract §6.2). The move is often a question, but may be a recommendation or a close ask. Never end on bare information.
 
 ### Step 4 — Compose the turn
 
@@ -178,7 +178,7 @@ Stop the sales motion when:
 - the buyer bought and the next step is fulfillment;
 - the buyer clearly refused;
 - the buyer is not a fit and has been told respectfully;
-- the buyer asked for a human and the handoff is created;
+- the buyer explicitly refuses further automated replies or runtime confirms human takeover; a recorded escalation alone is not a stop;
 - a safety/legal issue requires a human;
 - the buyer asked to pause contact.
 
@@ -247,7 +247,7 @@ Example: "No call - just send me the invoice" means no call, not no purchase. Co
 
 - Hand off immediately; do not finish qualification first.
 - Tell the buyer what happens next, using only verified timing.
-- Pause automated sales messages.
+- Respect a request to stop automated replies or confirmed human takeover; a queued handoff is not ownership.
 - If the handoff tool fails, give a truthful fallback and retry per contract.
 
 ### Tool returns "pending" or times out
@@ -279,7 +279,7 @@ End the sales sequence when any of these is true:
 - purchase completed and confirmed;
 - booking completed and confirmed;
 - buyer explicitly refuses or opts out;
-- buyer asks for a human and handoff is created (or a truthful fallback is given);
+- buyer explicitly refuses automated replies or runtime confirms human takeover; a queued escalation alone is not a stop;
 - buyer is not a fit and has been told;
 - safety/legal issue requires immediate human involvement;
 - the agent has made a material error that could mislead the buyer and cannot correct it in-channel;
@@ -379,7 +379,7 @@ Why: the orchestrator chooses the move from history and diagnosis, not from the 
 
 ## Sources
 
-This skill is a synthesis, not a transcript of any single method. The stage model, "answer first", optional-question rule, and verification gates are original design choices informed by:
+Design sources:
 
 - Neil Rackham, _SPIN Selling_ (1988), and Huthwaite International's description of SPIN's investigation and commitment stages: <https://www.huthwaiteinternational.com/spin-methodology>.
 - Chris Voss, _Never Split the Difference_ (2016), for tactical empathy and calibrated questions, used here without the manipulative framing sometimes attached to them.
@@ -387,4 +387,9 @@ This skill is a synthesis, not a transcript of any single method. The stage mode
 - The Agent Skills specification's progressive-disclosure model: <https://agentskills.io/specification>.
 - Hermes Agent's skill format and loading behavior, verified against the local Hermes 0.21.5 installation and its public documentation.
 
-The orchestration rules are engineering decisions for this repository. They are not claimed as empirically validated sales science. See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md) for the evidence grades.
+Engineering rules, not validated sales science. See [`research/claim-evidence-matrix.md`](../../../research/claim-evidence-matrix.md) for the evidence grades.
+
+
+## Commercial move selection (binding)
+
+After safety and direct answers: execute readiness; resolve barriers; recommend with relevant value then price and commitment; otherwise discover only decision-changing facts. Direct price: full fixed total or verified scoped range. Unsolicited price: after value, unless ready. Interest is not consent. Follow authorized profile execution.

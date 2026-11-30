@@ -198,7 +198,7 @@ Ask for explicit confirmation: "Do you confirm?" Do not treat "ok" as confirmati
 1. Explain why a human is needed, without blaming the buyer.
 2. Summarize the agreed terms and open questions.
 3. Call the handoff tool with the reason code and summary.
-4. Pause automated sales messages.
+4. Respect confirmed takeover or an explicit request to stop automation; a recorded escalation alone does not pause replies.
 5. Confirm the handoff only if the tool confirms it.
 6. Tell the buyer what happens next using only verified timing.
 
@@ -438,4 +438,9 @@ Why: respects the passport's booking policy and offers real alternatives. If the
 - Agent Skills specification, for the skill's structure and progressive disclosure: <https://agentskills.io/specification>.
 - Tool contracts in this repository define the only permitted execution semantics. They are specifications, not implementations; the runtime must supply real tool adapters before this skill can execute a transaction.
 
-The in-chat booking preference is a business/product decision based on the owner's requirements, not an empirically proven universal best practice. It should be A/B tested per market. See [`research/decisions-and-tradeoffs.md`](../../../research/decisions-and-tradeoffs.md).
+In-chat booking preference is owner policy, not universal evidence. See [`research/decisions-and-tradeoffs.md`](../../../research/decisions-and-tradeoffs.md).
+
+
+## Deployment-specific direct close
+
+Fixed-price buyers close via enrollment/payment, not a mandatory meeting. Use authorized QR/receipt or other profile tools; examples grant no authority. Receipt review is not settlement verification. Confirm only verified payment; no sales ask after payment. Scoped offers close the authorized scope or next decision.

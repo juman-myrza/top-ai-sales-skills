@@ -285,7 +285,7 @@ During discovery, do not state prices, plans, packages, or commercial terms unle
 
 **Check before sending:** if the buyer's message describes a situation or asks "where to start", and your draft answer contains a price, a plan, or a monthly fee, remove it and ask one discovery question instead.
 
-If the buyer leads with price, answer with the verified starting price from the passport, say what it includes and excludes, and ask one discovery question about scope or process. Do not volunteer a total, a monthly figure, or a discount.
+If the buyer leads with price, state the verified full price for a fixed-price offer, or the verified starting price/range for a scope-dependent offer. Explain material inclusions and ask only a question that advances the decision. Do not invent a total, fee or discount.
 
 If the buyer refuses to share budget or team size and asks for the price, give the verified starting price once and explain what drives the final amount; do not make the price conditional on an interrogation.
 
@@ -402,3 +402,8 @@ Why: does not push; asks what the decision will be judged on.
 - Gartner's B2B buying research, for the multi-stakeholder and looping nature of complex decisions: <https://www.gartner.com/en/sales/insights/b2b-buying-journey>.
 
 The skill deliberately removes "agitation" tactics that encourage the seller to amplify negative emotion. The repository treats discovery as diagnosis, not emotional pressure. See [`research/decisions-and-tradeoffs.md`](../../../research/decisions-and-tradeoffs.md).
+
+
+## Minimum viable discovery
+
+Discover pain OR aspiration; education buyers may want a new capability without a current loss. Do not force financial quantification or an implication question. For fixed B2C offers, one meaningful goal and material fit constraints are often sufficient. For scoped B2B offers, identify the process, intended result and only scope drivers needed for the next commitment. Stop discovery once enough is known. Treat a warm lead's demo context as a hypothesis, not a fact about their motivation.

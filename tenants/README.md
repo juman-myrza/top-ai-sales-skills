@@ -28,18 +28,18 @@ Rules:
 
 | File | Notes |
 |---|---|
-| `offers/ai-agent-implementation/3.0.1.json` | current approved GitHub mirror revision; runtime publication to Daniyar's profile is separate |
-| `offers/ai-agent-training/3.0.1.json` | current approved GitHub mirror revision; runtime publication to Daniyar's profile is separate |
+| `offers/ai-agent-implementation/3.1.0.json` | current approved GitHub mirror revision; runtime publication to Daniyar's profile is separate |
+| `offers/ai-agent-training/3.1.0.json` | current approved GitHub mirror revision; runtime publication to Daniyar's profile is separate |
 | `schema/passport.schema.json` | byte-identical to the repository schema |
-| `catalog.json` | points to the current approved 3.0.1 versions |
+| `catalog.json` | points to the current approved 3.1.0 versions |
 
-The v3.0.1 passports align with Business Strategy & Execution Plan v1.1. The implementation passport exposes only the approved Starter, Business and Enterprise starting prices; preliminary Care ranges are not quoteable plans. The Academy passport contains the approved two-month format, 50,000 KGS price, six-month video access and free repeat participation in later cohorts. Automated outbound follow-up is disabled until a separate cadence is approved. Tax/legal/refund terms, cohort-specific dates and prerequisites, and other owner-controlled items remain explicitly listed in `unresolved`; Daniyar must not guess or promise them.
+The v3.1.0 passports align with Business Strategy & Execution Plan v1.1. The implementation passport exposes only the approved Starter, Business and Enterprise starting prices; preliminary Care ranges are not quoteable plans. The Academy passport contains the approved fixed 30,000 KGS price, one month of classes (three sessions weekly), three months of feedback/support, six months of lesson access and one free repeat in the next cohort. Bounded inquiry-related follow-up is permitted under the current profile policy: at most two, with platform permission and consent, no marketing. The exact support start and channel remain owner-controlled. Tax/legal/refund terms, cohort-specific dates and prerequisites, and other owner-controlled items remain explicitly listed in `unresolved`; Daniyar must not guess or promise them.
 
 The GitHub mirror is **not** the authoritative runtime store. Tool bindings retain `not_implemented` or `degraded` where no verified runtime integration exists. Daniyar will not read these revisions until the same files are copied into `/opt/data/profiles/daniyar/passports/`, validated and published with the adapter. A passport status of `approved` does not mean the items listed in `unresolved` have been supplied; it means the published facts and safe agent boundaries are owner-approved.
 
 ## Sync
 
-The profile is authoritative. The repository mirror currently points to passport version `3.0.1` for both Daniyar offers. From a checked-out repository on the VPS, copy the versioned files and schema into the persistent profile store, then validate and publish each offer:
+The profile is authoritative. The repository mirror currently points to passport version `3.1.0` for both Daniyar offers. From a checked-out repository on the VPS, copy the versioned files and schema into the persistent profile store, then validate and publish each offer:
 
 ```bash
 cd /path/to/top-ai-sales-skills
@@ -52,19 +52,19 @@ cp product-passport/passport.schema.json "$DANIYAR_PASSPORT_ROOT/schema/passport
 
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" --tenant-id daniyar \
-  validate --offer-id ai-agent-implementation --version 3.0.1
+  validate --offer-id ai-agent-implementation --version 3.1.0
 
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" --tenant-id daniyar \
-  validate --offer-id ai-agent-training --version 3.0.1
+  validate --offer-id ai-agent-training --version 3.1.0
 
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" --tenant-id daniyar \
-  publish --offer-id ai-agent-implementation --version 3.0.1
+  publish --offer-id ai-agent-implementation --version 3.1.0
 
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" --tenant-id daniyar \
-  publish --offer-id ai-agent-training --version 3.0.1
+  publish --offer-id ai-agent-training --version 3.1.0
 ```
 
 Before publication, review each passport's `unresolved` list. These entries must not be filled by guessing. The current approved passports already contain fail-closed rules so Daniyar does not quote unsupported terms, claim unavailable integrations, or promise legal/tax/refund details. If an unresolved item becomes necessary for a particular customer's proposal, pause that promise and obtain owner/accountant/technical approval first.

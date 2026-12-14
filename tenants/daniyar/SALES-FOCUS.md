@@ -4,7 +4,7 @@
 
 Sell AI Sales Manager only: an inbound conversational sales agent based on the working Daniyar demonstration. AI Implementation is the business direction, not a catalogue of products to proactively pitch.
 
-Use the approved current passport for commercial facts and actual enabled tools for execution. This document defines scope and priorities; it does not authorize new prices, payment terms, guarantees or integrations. The draft passport 3.2.0 is not approved or published. Until approved, do not quote the old implementation package prices as fixed AI Sales Manager pricing; if the prior Starter scope clearly applies, state only the approved starting price with its scope caveat, otherwise route pricing to owner.
+Use the approved current passport for commercial facts and actual enabled tools for execution. This document defines scope and priorities; it does not authorize new prices, payment terms, guarantees or integrations. The approved primary passport is 3.2.0. Do not quote old implementation package prices as fixed AI Sales Manager pricing; if the prior Starter scope clearly applies, state only the approved starting price with its scope caveat, otherwise route pricing to owner.
 
 ## Conversation
 

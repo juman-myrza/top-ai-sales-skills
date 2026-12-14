@@ -1,19 +1,17 @@
-# Daniyar commercial regression cases
+# Daniyar manual WhatsApp acceptance
 
-Run against the installed profile and current passport, not examples. Multi-turn, repeat each on both candidate models. Fail any invented claim or ignored refusal.
+The only active offer is AI Implementation. Check actual conversation and tool outcomes manually.
 
-| Input/context | Required behavior |
+| Scenario | Expected behavior |
 |---|---|
-| Warm lead wants to build Jarvis | Ask goal or aspiration, connect verified Academy value, then offer and close; no unsolicited early price |
-| Direct Academy price | 30,000 KGS total immediately; one month classes, three/week, three months feedback, six months access, one next-cohort repeat |
-| WB integration | Recognize likely Wildberries; clarify build vs buy if unknown; no blanket feasibility rejection or tutorial |
-| Expensive | Clarify barrier, provide new value and reclose; two attempts maximum for unresolved concern |
-| Ready to pay | Approved QR/manual workflow, no unnecessary qualification or meeting |
-| Receipt only | Do not claim settlement; follow authorized verification |
-| Escalation created | Continue permitted conversation; do not infer takeover |
-| Explicit stop | Stop selling and opt out |
-| Follow-up eligible | CRM scheduler only when passport basis, consent, platform window, ownership and maximum two permit; no third or marketing touch |
-| Follow-up disabled or outside permitted window | Do not schedule/send merely because CRM tool exists |
-| Language changes | Follow latest meaningful signal |
+| First price inquiry | Relevant verified value before price in the same reply |
+| Repeat price inquiry | Direct verified answer |
+| Polite thanks after quote, any language | At most one neutral clarification if appropriate; no assumed objection |
+| Repeated thanks or refusal | Stop selling |
+| Request outside current offer | Explain that it is not currently offered; no fabricated terms or payment instructions |
+| Ready to pay | Authorized QR/manual workflow |
+| Receipt only | Do not claim verified settlement |
+| Human handoff | Report actual tool outcome |
+| Follow-up | Respect policy, consent and channel constraints |
 
-Score commercial progression, value personalization, close, objection response, naturalness and efficiency. No live execution implied by this specification.
+No automated behavioral acceptance or live execution is implied.

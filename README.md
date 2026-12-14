@@ -28,7 +28,7 @@ For an unfamiliar complex offer, state a concise relevant benefit before the ver
 
 ## Existing Daniyar deployment
 
-Keep the existing passport schema and plugin if they supply AI Implementation facts. AI Implementation is the only active offer. Back up the runtime store and reconcile its active catalog with the single-offer tenant configuration, preserving the current implementation entry and its hash. Remove retired offer files from the active store. Check resolve, lookup and authority; review profile instructions, old pending follow-ups, any guard and active sessions. The repository tenant mirror is not the live store. Replace obsolete v1 activation instructions with the configuration above. Do not remove a guard or schema until its actual dependencies are reviewed.
+Keep the existing passport schema and plugin if they supply AI Implementation facts. AI Sales Manager is the sole proactively marketed product under AI Implementation. See [Daniyar sales focus](tenants/daniyar/SALES-FOCUS.md). The focused passport v3.2.0 is a draft; v3.1.0 remains the published mirror until commercial approval. Back up the runtime store and reconcile its active catalog with the single-offer tenant configuration, preserving the current implementation entry and its hash. Remove retired offer files from the active store. Check resolve, lookup and authority; review profile instructions, old pending follow-ups, any guard and active sessions. The repository tenant mirror is not the live store. Replace obsolete v1 activation instructions with the configuration above. Do not remove a guard or schema until its actual dependencies are reviewed.
 
 ## Legacy material
 

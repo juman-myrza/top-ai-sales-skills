@@ -1,6 +1,6 @@
 # Tenant business data
 
-Daniyar has one active offer: AI Implementation, passport `ai-agent-implementation` version 3.1.0. The GitHub catalog is the desired single-offer configuration, not proof of deployment. The persistent Hermes store is authoritative at runtime. The v2 skills installer does not touch passports, plugins, CRM or profile instructions.
+Daniyar proactively markets only AI Sales Manager under AI Implementation. See [sales focus](daniyar/SALES-FOCUS.md). The current published mirror is `ai-agent-implementation` 3.1.0; the focused [3.2.0 draft](daniyar/drafts/ai-agent-implementation-3.2.0.json) is outside the active store and must not be published until product-specific commercial terms are approved. The GitHub catalog is the desired single-offer configuration, not proof of deployment. The persistent Hermes store is authoritative at runtime. The v2 skills installer does not touch passports, plugins, CRM or profile instructions.
 
 ## Runtime migration
 

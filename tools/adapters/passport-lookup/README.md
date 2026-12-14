@@ -81,10 +81,10 @@ cp product-passport/passport.schema.json \
 {
   "tenant_id": "daniyar",
   "offers": {
-    "ai-agent-training": {
-      "passport_id": "ai-agent-training",
+    "ai-agent-implementation": {
+      "passport_id": "ai-agent-implementation",
       "current_version": "1.0.0",
-      "file": "offers/ai-agent-training/1.0.0.json",
+      "file": "offers/ai-agent-implementation/1.0.0.json",
       "sha256": "<64-char lowercase sha256>"
     }
   },
@@ -138,18 +138,18 @@ This note contains no product names, prices, or file locations.
 
 ## 3. Publishing a passport
 
-For this simple store, `passport_id`, `offer.id`, the catalog key, and the `offers/<offer_id>/` directory name must be the same identifier. The Daniyar mirror lists `ai-agent-implementation` and `ai-agent-training` in the [current catalog](../../../tenants/daniyar/passports/catalog.json). Use the catalog's `current_version` and `file` for each offer; see the [tenant sync instructions](../../../tenants/README.md). `publish` refuses draft passports: only approved versions with approval metadata and an effective date may be published. The mirror is not the runtime store.
+For this simple store, `passport_id`, `offer.id`, the catalog key, and the `offers/<offer_id>/` directory name must be the same identifier. The Daniyar mirror lists only `ai-agent-implementation` in the [current catalog](../../../tenants/daniyar/passports/catalog.json). Use the catalog's `current_version` and `file` for each offer; see the [tenant sync instructions](../../../tenants/README.md). `publish` refuses draft passports: only approved versions with approval metadata and an effective date may be published. The mirror is not the runtime store.
 
 A version file must be named `offers/<offer_id>/<version>.json`, and its internal `version` must match the filename.
 
 Validate first (from the repository root):
 
 ```bash
-ACADEMY_VERSION=$(python3 -c 'import json; print(json.load(open("tenants/daniyar/passports/catalog.json"))["offers"]["ai-agent-training"]["current_version"])')
+IMPLEMENTATION_VERSION=$(python3 -c 'import json; print(json.load(open("tenants/daniyar/passports/catalog.json"))["offers"]["ai-agent-implementation"]["current_version"])')
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" \
   --tenant-id daniyar \
-  validate --offer-id ai-agent-training --version "$ACADEMY_VERSION"
+  validate --offer-id ai-agent-implementation --version "$IMPLEMENTATION_VERSION"
 ```
 
 Publish only after your business approval:
@@ -158,7 +158,7 @@ Publish only after your business approval:
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" \
   --tenant-id daniyar \
-  publish --offer-id ai-agent-training --version "$ACADEMY_VERSION"
+  publish --offer-id ai-agent-implementation --version "$IMPLEMENTATION_VERSION"
 ```
 
 `publish`:
@@ -195,7 +195,7 @@ python3 tools/adapters/passport-lookup/passport_lookup.py \
   --tenant-id daniyar lookup <<'JSON'
 {
   "operation": "lookup",
-  "offer_id": "ai-agent-training",
+  "offer_id": "ai-agent-implementation",
   "locale": "ru",
   "requested_fields": [
     "pricing.plans",
@@ -223,7 +223,7 @@ The Hermes tool name is `passport_lookup` (underscore). It is the implementation
 
 ## 5. Changing a price or policy without reinstalling skills
 
-1. Create a new version, for example `offers/ai-agent-training/1.1.0.json`.
+1. Create a new version, for example `offers/ai-agent-implementation/1.1.0.json`.
 2. Update its internal `version`, `metadata.changelog`, and approval metadata.
 3. Run `validate`.
 4. Run `publish`.
@@ -235,7 +235,7 @@ Rollback is the same operation against the older file:
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root "$DANIYAR_PASSPORT_ROOT" \
   --tenant-id daniyar \
-  publish --offer-id ai-agent-training --version <previous-approved-version>
+  publish --offer-id ai-agent-implementation --version <previous-approved-version>
 ```
 
 This changes only the catalog pointer. It does not delete the newer file and does not reinstall or rebuild any skill.
@@ -253,7 +253,7 @@ The lifecycles are independent:
 # Data only
 python3 tools/adapters/passport-lookup/passport_lookup.py \
   --root /opt/data/profiles/daniyar/passports \
-  publish --offer-id ai-agent-training --version 1.1.0
+  publish --offer-id ai-agent-implementation --version 1.1.0
 ```
 
 `install.sh` touches `skills/sales/` and its activation files, not `passports/` or `plugins/passport-lookup/`. `uninstall.sh` likewise leaves the persistent store and plugin data alone.

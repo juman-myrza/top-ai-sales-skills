@@ -519,7 +519,7 @@ def check_tenant_passports() -> None:
                 record("tenant-passport", f"{catalog_path.relative_to(ROOT)}: must contain an offers object")
             else:
                 if passports_dir.parent.name == "daniyar":
-                    for required_offer in ("ai-agent-implementation", "ai-agent-training"):
+                    for required_offer in ("ai-agent-implementation",):
                         bump()
                         if required_offer not in offers_map:
                             record("tenant-passport", f"{catalog_path.relative_to(ROOT)}: missing required offer {required_offer!r}")

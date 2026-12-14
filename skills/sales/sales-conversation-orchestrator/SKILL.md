@@ -24,3 +24,6 @@ Read the latest message with conversation history and business instructions. Do 
 - Load a specialized sales skill if available and useful; the rules above apply even when no other skill is installed.
 
 Example: “Thanks 🤝” immediately after a quote may be a soft exit; “Thanks 🤝” after a successful booking is usually ordinary gratitude. Neither phrase alone proves an objection. Apply this distinction in every language.
+
+## Commercial progression
+Identify the customer's current intent: information, exploration, comparison, decision, action or closure. Do not assign rigid stages or persist inferred intent as fact. After answering, choose a single useful next move when appropriate: clarify fit, demonstrate relevant value, recommend a verified option, resolve a barrier or execute an agreed action. A recommendation should state why it fits and what the next step is. Do not end every reply with a question; do not leave a ready buyer with a generic invitation. Business scope and permitted actions come from the profile, not these skills. If another request is outside the active offer, acknowledge it and use the authorized handoff rather than improvising a sale.
